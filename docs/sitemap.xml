@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.mrgstudios.de/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://www.mrgstudios.de/doomscroll/</loc>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://www.mrgstudios.de/kontakt/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://www.mrgstudios.de/agbs-doomscroll/</loc>
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://www.mrgstudios.de/app-datenschutz/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://www.mrgstudios.de/app-datenschutz/doomscroll/</loc>
@@ -51,5 +51,17 @@
   <url>
     <loc>https://www.mrgstudios.de/app-datenschutz/mehr-oder-weniger/</loc>
     <lastmod>2026-10-04</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mrgstudios.de/talking/</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mrgstudios.de/talking/faq/</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mrgstudios.de/app-datenschutz/talking/</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
 </urlset>
