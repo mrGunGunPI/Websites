@@ -541,3 +541,7 @@ h1,h2{hyphens:manual;-webkit-hyphens:manual;overflow-wrap:break-word}
 .talking-visual{display:flex;align-items:center;justify-content:center}
 .talking-icon{display:block;width:min(260px,70%);height:auto;border-radius:22%;box-shadow:0 12px 32px rgba(20,30,80,.18)}
 /* ===== Talking: Ende ===== */
+
+/* ===== Eigene App: Anfang ===== */
+.svc-price{margin:20px 0 0;padding:16px 20px;max-width:64ch;border:2px solid var(--violet);border-radius:16px;background:var(--white)}
+/* ===== Eigene App: Ende ===== */
