@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="de" class="dl-l-de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mehr oder Weniger laden: Kartenspiel | MRGstudios</title>
+<meta name="description" content="Mehr oder Weniger: Rate, ob die nächste Karte höher oder niedriger ist. Allein, zu zweit auf einem Gerät oder online in 1v1 und 2v2. Für Android und iOS.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://www.mrgstudios.de/mehr-oder-weniger/distribution/">
+<meta property="og:title" content="Mehr oder Weniger laden: Kartenspiel | MRGstudios">
+<meta property="og:description" content="Mehr oder Weniger: Rate, ob die nächste Karte höher oder niedriger ist. Allein, zu zweit auf einem Gerät oder online in 1v1 und 2v2. Für Android und iOS.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.mrgstudios.de/mehr-oder-weniger/distribution/">
+<meta property="og:image" content="https://www.mrgstudios.de/assets/img/mow-og.jpg">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:site_name" content="MRGstudios">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mehr oder Weniger laden: Kartenspiel | MRGstudios">
+<meta name="twitter:description" content="Mehr oder Weniger: Rate, ob die nächste Karte höher oder niedriger ist. Allein, zu zweit auf einem Gerät oder online in 1v1 und 2v2. Für Android und iOS.">
+<meta name="twitter:image" content="https://www.mrgstudios.de/assets/img/mow-og.jpg">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/css/style.css">
+<style>
+html.dl-l-de [data-l="en"],html.dl-l-en [data-l="de"]{display:none!important}
+.site-header .header-in{gap:10px}
+.dl-lang{display:inline-flex;flex:none;border:2px solid var(--navy);border-radius:999px;overflow:hidden;background:#fff}
+.dl-lang button{min-height:44px;min-width:54px;padding:0 14px;border:0;background:transparent;color:var(--navy);font:inherit;font-size:.9375rem;font-weight:800;line-height:1;cursor:pointer}
+.dl-lang button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.dl-lang button:not([aria-pressed="true"]):hover{background:var(--tint-lilac)}
+.dl-lang button:focus-visible{outline-offset:-5px}
+@media (max-width:599px){.site-header a.dl-head-cta{display:none}}
+.dl-app{display:flex;align-items:center;gap:12px;margin:0 0 20px;font-weight:800;font-size:1.125rem;line-height:1.2}
+.dl-app img{width:56px;height:56px;border-radius:14px;box-shadow:0 8px 16px -8px rgba(34,37,97,.5)}
+.dl-app small{display:block;margin-top:2px;font-weight:500;font-size:.875rem;color:var(--muted)}
+.dl-hero{padding-top:28px;padding-bottom:40px}
+@container main (min-width:852px){.dl-hero{padding-top:40px;padding-bottom:52px}}
+.dl-hero h1,.dl-hero .dl-h1{font-size:clamp(2rem,1.3rem + 3vw,3.125rem);font-weight:800;line-height:1.12;letter-spacing:-.025em;text-wrap:balance;margin:0 0 14px;padding:0}
+.dl-hero .mrg-lead{max-width:44ch}
+.dl-hero .mrg-btns{margin:24px 0 14px}
+a.mrg-btn.dl-store{min-height:68px;padding:10px 22px 10px 18px;justify-content:flex-start;gap:12px;text-align:left;flex:1 1 232px}
+a.mrg-btn.dl-store.dl-only{flex:0 1 340px}
+.dl-store-t{display:flex;flex-direction:column;gap:3px;line-height:1.2}
+.dl-store-t strong{font-size:1.0625rem}
+.dl-store-t small{font-size:.875rem;font-weight:500;opacity:.92}
+.dl-ios .dl-store-ios{order:-1}
+.dl-android .dl-store-and{order:-1}
+.dl-ios a.mrg-btn.dl-store-and,.dl-android a.mrg-btn.dl-store-ios:not(.dl-only){background:transparent;color:var(--navy)}
+.dl-ios a.mrg-btn.dl-store-and:hover,.dl-android a.mrg-btn.dl-store-ios:not(.dl-only):hover{background:var(--navy);color:#fff}
+.dl-ios .mrg-dark a.mrg-btn.dl-store-and,.dl-android .mrg-dark a.mrg-btn.dl-store-ios:not(.dl-only){background:transparent;color:#fff;border-color:rgba(255,255,255,.75)}
+.dl-ios .mrg-dark a.mrg-btn.dl-store-and:hover,.dl-android .mrg-dark a.mrg-btn.dl-store-ios:not(.dl-only):hover{background:#fff;color:var(--navy);border-color:#fff}
+.dl-qr{display:none;align-items:center;gap:16px;margin-top:20px;max-width:430px}
+.dl-qr-code{flex:none;width:132px;height:132px;padding:6px;background:#fff;border:1px solid var(--line);border-radius:14px}
+.dl-qr-code svg{display:block;width:100%;height:100%}
+.dl-qr p{margin:0;font-size:.9375rem;line-height:1.45;color:var(--muted)}
+@media (hover:hover) and (pointer:fine) and (min-width:900px){.dl-qr{display:flex}}
+.dl-shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 4px 20px;margin:0 -4px;-webkit-overflow-scrolling:touch}
+.dl-shots .mrg-dev{flex:0 0 min(62%,220px);margin:0;scroll-snap-align:center}
+@container main (min-width:720px){.dl-shots{justify-content:center;overflow:visible;padding-bottom:4px}}
+@container main (min-width:552px) and (max-width:851px){.mrg-cards.dl-three{grid-template-columns:1fr}}
+@container main (min-width:852px){.mrg-cards.dl-three{grid-template-columns:repeat(3,1fr)}}
+.dl-card h3{margin-bottom:6px}
+.dl-card a.mrg-btn{margin-top:18px;width:100%}
+.mrg-cards.dl-one{grid-template-columns:1fr;max-width:480px;margin-left:auto;margin-right:auto}
+.mrg-cta .mrg-btns{margin:28px 0 12px}
+.dl-footer .footer-in{padding-top:28px}
+.dl-footer .footer-links-row{display:flex;flex-wrap:wrap;gap:0 24px}
+.dl-bar{display:none}
+@media (max-width:699px){
+  .dl-bar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:90;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid var(--line);box-shadow:0 -12px 24px -14px rgba(34,37,97,.4);transform:translateY(110%);visibility:hidden}
+  .dl-bar.dl-bar-on{transform:none;visibility:visible}
+  .dl-bar a.mrg-btn{flex:1 1 0;min-height:52px;padding:0 10px;font-size:.9375rem}
+  .dl-footer{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+}
+@media (max-width:699px) and (prefers-reduced-motion:no-preference){.dl-bar{transition:transform .25s ease,visibility .25s}}
+</style>
+<noscript><style>@media (max-width:699px){.dl-bar{transform:none!important;visibility:visible!important}}</style></noscript>
+<script>(function(){var d=document.documentElement,u=navigator.userAgent||"",m=/[?&]lang=(de|en)\b/.exec(location.search),L=m?m[1]:(/^de/i.test(navigator.language||"")?"de":"en"),c="dl-l-"+L;d.lang=L;if(/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1)){c+=" dl-ios"}else if(/Android/.test(u)){c+=" dl-android"}d.className=c})();</script>
+</head>
+<body class="dl">
+<a class="skip-link" data-l="de" lang="de" href="#laden-de">Zu den Download-Knöpfen springen</a>
+<a class="skip-link" data-l="en" lang="en" href="#laden-en">Skip to the download buttons</a>
+<header class="site-header">
+<div class="header-in">
+<a class="brand" href="/"><img src="/assets/img/logo-wortmarke.png" width="400" height="127" alt="MRGstudios Logo"></a>
+<a class="mrg-btn dl-head-cta" data-l="de" lang="de" href="#laden-de">Jetzt laden</a>
+<a class="mrg-btn dl-head-cta" data-l="en" lang="en" href="#laden-en">Get the app</a>
+<div class="dl-lang" role="group" aria-label="Sprache wählen / Choose language">
+<button type="button" data-set="de" lang="de" aria-pressed="true" aria-label="Deutsch">DE</button>
+<button type="button" data-set="en" lang="en" aria-pressed="false" aria-label="English">EN</button>
+</div>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap">
+<div data-l="de" lang="de">
+<section class="mrg-sec mrg-hero mrg-bg-cream dl-hero" aria-labelledby="h-hero-de">
+<div class="mrg-split">
+<div>
+<p class="dl-app"><img src="/assets/img/mow-icon-128.png" width="128" height="128" alt=""><span>Mehr oder Weniger<small>von MRGstudios · für Android und iOS</small></span></p>
+<h1 id="h-hero-de">Rate, ob die nächste Karte höher oder niedriger ist.</h1>
+<p class="mrg-lead">Mehr oder Weniger ist das Kartenspiel für Android und iOS: allein, zu zweit auf einem Gerät oder online in 1v1 und 2v2.</p>
+<div class="mrg-btns dl-stores" id="laden-de"><a class="mrg-btn dl-store dl-store-and" href="https://play.google.com/store/apps/details?id=de.mehroderweniger.app&amp;referrer=utm_source%3Dmrg_distribution%26utm_medium%3Dlandingpage%26utm_campaign%3Dmehr-oder-weniger%26utm_content%3Dde" rel="noopener"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg><span class="dl-store-t"><strong>Bei Google Play laden</strong><small>Für Android</small></span></a><a class="mrg-btn dl-store dl-store-ios" href="https://apps.apple.com/de/app/mehr-oder-weniger-kartenspiel/id6829194877" rel="noopener"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg><span class="dl-store-t"><strong>Im App Store laden</strong><small>Für iPhone und iPad ab iOS 18.2</small></span></a></div>
+<p class="mrg-small mrg-micro">Für Android und iOS (ab iOS 18.2).</p>
+<div class="dl-qr"><div class="dl-qr-code" role="img" aria-label="QR-Code zu dieser Seite: mit dem Handy scannen"><svg viewBox="-2 -2 37 37" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><rect x="-2" y="-2" width="37" height="37" fill="#fff"/><path fill="#15173F" d="M0 0h7v1h-7zM10 0h1v1h-1zM14 0h1v1h-1zM16 0h1v1h-1zM19 0h5v1h-5zM26 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM10 1h1v1h-1zM15 1h1v1h-1zM20 1h3v1h-3zM26 1h1v1h-1zM32 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h2v1h-2zM11 2h2v1h-2zM14 2h2v1h-2zM18 2h4v1h-4zM26 2h1v1h-1zM28 2h3v1h-3zM32 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h4v1h-4zM17 3h1v1h-1zM19 3h2v1h-2zM22 3h3v1h-3zM26 3h1v1h-1zM28 3h3v1h-3zM32 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h5v1h-5zM14 4h3v1h-3zM18 4h4v1h-4zM23 4h1v1h-1zM26 4h1v1h-1zM28 4h3v1h-3zM32 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM10 5h1v1h-1zM13 5h1v1h-1zM17 5h2v1h-2zM20 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h7v1h-7zM8 7h1v1h-1zM16 7h1v1h-1zM20 7h2v1h-2zM23 7h1v1h-1zM0 8h1v1h-1zM2 8h5v1h-5zM9 8h5v1h-5zM17 8h2v1h-2zM22 8h3v1h-3zM26 8h5v1h-5zM0 9h2v1h-2zM4 9h1v1h-1zM7 9h1v1h-1zM11 9h3v1h-3zM16 9h5v1h-5zM23 9h1v1h-1zM26 9h2v1h-2zM29 9h2v1h-2zM32 9h1v1h-1zM2 10h1v1h-1zM4 10h3v1h-3zM9 10h2v1h-2zM12 10h5v1h-5zM18 10h1v1h-1zM20 10h2v1h-2zM24 10h3v1h-3zM28 10h1v1h-1zM30 10h2v1h-2zM0 11h1v1h-1zM2 11h3v1h-3zM7 11h1v1h-1zM11 11h1v1h-1zM13 11h1v1h-1zM15 11h2v1h-2zM21 11h3v1h-3zM26 11h1v1h-1zM28 11h3v1h-3zM1 12h1v1h-1zM3 12h2v1h-2zM6 12h3v1h-3zM10 12h1v1h-1zM14 12h4v1h-4zM19 12h2v1h-2zM22 12h4v1h-4zM27 12h3v1h-3zM31 12h1v1h-1zM3 13h2v1h-2zM7 13h1v1h-1zM9 13h1v1h-1zM13 13h1v1h-1zM15 13h1v1h-1zM17 13h8v1h-8zM26 13h1v1h-1zM29 13h4v1h-4zM2 14h3v1h-3zM6 14h1v1h-1zM8 14h1v1h-1zM12 14h1v1h-1zM15 14h3v1h-3zM22 14h1v1h-1zM24 14h3v1h-3zM29 14h3v1h-3zM0 15h1v1h-1zM5 15h1v1h-1zM10 15h1v1h-1zM13 15h1v1h-1zM15 15h1v1h-1zM18 15h2v1h-2zM21 15h6v1h-6zM29 15h2v1h-2zM0 16h1v1h-1zM3 16h1v1h-1zM5 16h2v1h-2zM8 16h4v1h-4zM13 16h3v1h-3zM17 16h1v1h-1zM22 16h1v1h-1zM24 16h2v1h-2zM27 16h3v1h-3zM32 16h1v1h-1zM0 17h2v1h-2zM4 17h1v1h-1zM7 17h2v1h-2zM12 17h2v1h-2zM16 17h12v1h-12zM29 17h2v1h-2zM32 17h1v1h-1zM2 18h1v1h-1zM6 18h2v1h-2zM10 18h8v1h-8zM26 18h3v1h-3zM30 18h2v1h-2zM1 19h1v1h-1zM3 19h3v1h-3zM9 19h1v1h-1zM11 19h1v1h-1zM14 19h3v1h-3zM20 19h4v1h-4zM25 19h1v1h-1zM27 19h6v1h-6zM1 20h2v1h-2zM4 20h7v1h-7zM17 20h1v1h-1zM22 20h1v1h-1zM25 20h1v1h-1zM27 20h3v1h-3zM31 20h2v1h-2zM0 21h1v1h-1zM2 21h1v1h-1zM4 21h2v1h-2zM9 21h1v1h-1zM11 21h2v1h-2zM15 21h2v1h-2zM18 21h6v1h-6zM26 21h1v1h-1zM30 21h1v1h-1zM32 21h1v1h-1zM0 22h1v1h-1zM5 22h4v1h-4zM13 22h2v1h-2zM20 22h1v1h-1zM25 22h1v1h-1zM28 22h1v1h-1zM31 22h1v1h-1zM0 23h1v1h-1zM2 23h4v1h-4zM7 23h1v1h-1zM9 23h6v1h-6zM16 23h1v1h-1zM18 23h1v1h-1zM21 23h2v1h-2zM25 23h2v1h-2zM30 23h2v1h-2zM0 24h1v1h-1zM3 24h4v1h-4zM8 24h2v1h-2zM12 24h3v1h-3zM17 24h1v1h-1zM19 24h1v1h-1zM22 24h1v1h-1zM24 24h5v1h-5zM32 24h1v1h-1zM8 25h1v1h-1zM11 25h1v1h-1zM13 25h1v1h-1zM16 25h9v1h-9zM28 25h1v1h-1zM30 25h1v1h-1zM32 25h1v1h-1zM0 26h7v1h-7zM10 26h1v1h-1zM13 26h1v1h-1zM15 26h3v1h-3zM20 26h5v1h-5zM26 26h1v1h-1zM28 26h1v1h-1zM30 26h2v1h-2zM0 27h1v1h-1zM6 27h1v1h-1zM8 27h3v1h-3zM13 27h2v1h-2zM16 27h1v1h-1zM18 27h1v1h-1zM20 27h2v1h-2zM23 27h2v1h-2zM28 27h4v1h-4zM0 28h1v1h-1zM2 28h3v1h-3zM6 28h1v1h-1zM8 28h2v1h-2zM14 28h1v1h-1zM17 28h2v1h-2zM22 28h1v1h-1zM24 28h6v1h-6zM31 28h2v1h-2zM0 29h1v1h-1zM2 29h3v1h-3zM6 29h1v1h-1zM8 29h4v1h-4zM13 29h1v1h-1zM15 29h1v1h-1zM18 29h6v1h-6zM25 29h1v1h-1zM28 29h2v1h-2zM31 29h2v1h-2zM0 30h1v1h-1zM2 30h3v1h-3zM6 30h1v1h-1zM8 30h3v1h-3zM13 30h1v1h-1zM15 30h2v1h-2zM21 30h7v1h-7zM29 30h2v1h-2zM0 31h1v1h-1zM6 31h1v1h-1zM11 31h2v1h-2zM14 31h1v1h-1zM16 31h1v1h-1zM19 31h1v1h-1zM21 31h1v1h-1zM25 31h1v1h-1zM28 31h3v1h-3zM0 32h7v1h-7zM8 32h4v1h-4zM13 32h1v1h-1zM17 32h2v1h-2zM20 32h1v1h-1zM22 32h6v1h-6zM29 32h1v1h-1zM31 32h1v1h-1z"/></svg></div><p><strong>Am Computer?</strong> Scanne den Code mit deinem Handy und lade Mehr oder Weniger dort.</p></div>
+</div>
+<div class="mrg-pair mrg-visual" role="group" aria-label="Screenshots der App: Hauptscreen und Online-Partie">
+<figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1477"><img src="/assets/img/mow-hauptscreen.jpg" width="720" height="1477" loading="lazy" alt="Mehr oder Weniger: Hauptscreen mit Anzeigen für Serie, Punkte und Stapel, aufgedecktem Pik-Bube und den Buttons WENIGER und MEHR"></div></div><figcaption>Hauptscreen</figcaption></figure><figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1479"><img src="/assets/img/mow-online-partie.jpg" width="720" height="1479" loading="lazy" alt="Mehr oder Weniger: Online-Partie in Runde 1 von 5 mit aufgedecktem Herz-Ass, Hinweis „entscheidet noch“ zum Gegner und den Buttons WENIGER und MEHR"></div></div><figcaption>Online-Partie</figcaption></figure>
+</div>
+</div>
+</section>
+
+<section class="mrg-sec mrg-bg-white" aria-labelledby="h-nutzen-de">
+<h2 id="h-nutzen-de">Das bekommst du</h2>
+<div class="mrg-cards dl-three">
+<article class="mrg-card"><div class="mrg-ico mrg-ico-l" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="4" y="6" width="11" height="14" rx="2"/><path d="M9 3h9a2 2 0 0 1 2 2v11"/></svg></div><h3>In Sekunden verstanden</h3><p>Eine Karte wird aufgedeckt, du tippst auf MEHR oder WENIGER. Richtig geraten: es geht weiter. Falsch geraten: du hast verloren.</p></article><article class="mrg-card"><div class="mrg-ico mrg-ico-t" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14c2.5 0 4.5 2 4.5 5"/></svg></div><h3>Allein, zu zweit oder online</h3><p>Einzelspieler, zwei Spieler auf einem Gerät oder online in 1v1 und 2v2.</p></article><article class="mrg-card"><div class="mrg-ico mrg-ico-y" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H4v1a3 3 0 0 0 4 3M16 6h4v1a3 3 0 0 1-4 3M12 13v4M8 20h8"/></svg></div><h3>Kronen und Bestenliste</h3><p>Gewinne online Kronen und vergleiche dich in der weltweiten Bestenliste. Dazu gibt es Skins für deine Kartenrücken.</p></article>
+</div>
+</section>
+
+<section class="mrg-sec mrg-bg-peach" aria-labelledby="h-shots-de">
+<h2 id="h-shots-de">So sieht Mehr oder Weniger aus</h2>
+<div class="dl-shots" role="group" tabindex="0" aria-label="Weitere Screenshots der App">
+<figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1479"><img src="/assets/img/mow-spielmodi.jpg" width="720" height="1479" loading="lazy" alt="Mehr oder Weniger: Dialog Spielmodi mit lokal Einzelspieler und 2 Spieler sowie online 1v1 und 2v2"></div></div><figcaption>Spielmodi</figcaption></figure><figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1479"><img src="/assets/img/mow-2-spieler.jpg" width="720" height="1479" loading="lazy" alt="Mehr oder Weniger: Modus 2 Spieler auf einem Gerät, das Spielfeld ist doppelt vorhanden, das obere Feld steht auf dem Kopf"></div></div><figcaption>2 Spieler auf einem Gerät</figcaption></figure><figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1479"><img src="/assets/img/mow-bestenliste.jpg" width="720" height="1479" loading="lazy" alt="Mehr oder Weniger: Bestenliste mit Suchfeld Freunde suchen, Filter Nur Favoriten und Rangliste mit Punkten und Kronen"></div></div><figcaption>Bestenliste</figcaption></figure>
+</div>
+</section>
+
+<section class="mrg-sec mrg-bg-white" aria-labelledby="h-schritte-de">
+<h2 id="h-schritte-de">So funktioniert’s</h2>
+<ol class="mrg-steps">
+<li><div class="mrg-num" aria-hidden="true">1</div><p><strong>Eine Karte wird aufgedeckt.</strong> Du siehst sie und weißt, welchen Wert sie hat.</p></li><li><div class="mrg-num" aria-hidden="true">2</div><p><strong>Du rätst.</strong> Ist die nächste Karte höher oder niedriger? Tippe auf MEHR oder auf WENIGER.</p></li><li><div class="mrg-num" aria-hidden="true">3</div><p><strong>Richtig geraten: es geht weiter.</strong> Falsch geraten: Du hast verloren.</p></li>
+</ol>
+</section>
+
+<section class="mrg-sec mrg-bg-cream" aria-labelledby="h-stores-de">
+<h2 id="h-stores-de">Für Android und iOS</h2>
+<div class="mrg-cards">
+<article class="mrg-card dl-card"><h3>Android</h3><p>Lade Mehr oder Weniger bei Google Play.</p><a class="mrg-btn dl-store-and" href="https://play.google.com/store/apps/details?id=de.mehroderweniger.app&amp;referrer=utm_source%3Dmrg_distribution%26utm_medium%3Dlandingpage%26utm_campaign%3Dmehr-oder-weniger%26utm_content%3Dde" rel="noopener">Bei Google Play laden</a></article><article class="mrg-card dl-card"><h3>iPhone und iPad</h3><p>Lade Mehr oder Weniger im App Store. Ab iOS 18.2.</p><a class="mrg-btn dl-store-ios" href="https://apps.apple.com/de/app/mehr-oder-weniger-kartenspiel/id6829194877" rel="noopener">Im App Store laden</a></article>
+</div>
+</section>
+
+<section class="mrg-sec mrg-bg-white" aria-labelledby="h-faq-de">
+<h2 id="h-faq-de">Häufige Fragen</h2>
+<details class="mrg-faq"><summary>Brauche ich Internet?</summary><div><p>Einzelspieler und 2 Spieler auf einem Gerät spielst du lokal. Die Online-Modi 1v1 und 2v2 brauchen eine Internetverbindung.</p></div></details><details class="mrg-faq"><summary>Brauche ich ein Konto?</summary><div><p>Für die Online-Funktionen brauchst du ein Spielerkonto mit E-Mail-Adresse und Passwort. In der iOS-Version kannst du dich auch mit Apple anmelden.</p></div></details><details class="mrg-faq"><summary>Gibt es Werbung?</summary><div><p>Auf Android ja, sie kommt von Google AdMob. Die iOS-Version zeigt keine Werbung.</p></div></details><details class="mrg-faq"><summary>Auf welchen Geräten läuft die App?</summary><div><p>Auf Android (Google Play) sowie auf iPhone und iPad ab iOS 18.2 (App Store).</p></div></details>
+</section>
+
+<section class="mrg-sec mrg-dark mrg-cta" aria-labelledby="h-cta-de" id="ende-de">
+<h2 id="h-cta-de">Bereit für eine Runde?</h2>
+<p class="mrg-lead">Lade Mehr oder Weniger bei Google Play oder im App Store.</p>
+<div class="mrg-btns dl-stores"><a class="mrg-btn dl-store dl-store-and" href="https://play.google.com/store/apps/details?id=de.mehroderweniger.app&amp;referrer=utm_source%3Dmrg_distribution%26utm_medium%3Dlandingpage%26utm_campaign%3Dmehr-oder-weniger%26utm_content%3Dde" rel="noopener"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg><span class="dl-store-t"><strong>Bei Google Play laden</strong><small>Für Android</small></span></a><a class="mrg-btn dl-store dl-store-ios" href="https://apps.apple.com/de/app/mehr-oder-weniger-kartenspiel/id6829194877" rel="noopener"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg><span class="dl-store-t"><strong>Im App Store laden</strong><small>Für iPhone und iPad ab iOS 18.2</small></span></a></div>
+</section>
+</div>
+<div data-l="en" lang="en">
+<section class="mrg-sec mrg-hero mrg-bg-cream dl-hero" aria-labelledby="h-hero-en">
+<div class="mrg-split">
+<div>
+<p class="dl-app"><img src="/assets/img/mow-icon-128.png" width="128" height="128" alt=""><span>More or Less<small>by MRGstudios · for Android and iOS</small></span></p>
+<p class="dl-h1" role="heading" aria-level="1" id="h-hero-en">Guess if the next card is higher or lower.</p>
+<p class="mrg-lead">More or Less is the card game for Android and iOS: play alone, with two players on one device, or online in 1v1 and 2v2.</p>
+<div class="mrg-btns dl-stores" id="laden-en"><a class="mrg-btn dl-store dl-store-and" href="https://play.google.com/store/apps/details?id=de.mehroderweniger.app&amp;hl=en&amp;referrer=utm_source%3Dmrg_distribution%26utm_medium%3Dlandingpage%26utm_campaign%3Dmehr-oder-weniger%26utm_content%3Den" rel="noopener"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg><span class="dl-store-t"><strong>Get it on Google Play</strong><small>For Android</small></span></a><a class="mrg-btn dl-store dl-store-ios" href="https://apps.apple.com/us/app/more-or-less-cardgame/id6829194877" rel="noopener"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg><span class="dl-store-t"><strong>Get it on the App Store</strong><small>For iPhone and iPad, iOS 18.2 or later</small></span></a></div>
+<p class="mrg-small mrg-micro">Available for Android and iOS (iOS 18.2 or later).</p>
+<div class="dl-qr"><div class="dl-qr-code" role="img" aria-label="QR code for this page: scan it with your phone"><svg viewBox="-2 -2 37 37" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><rect x="-2" y="-2" width="37" height="37" fill="#fff"/><path fill="#15173F" d="M0 0h7v1h-7zM10 0h1v1h-1zM14 0h1v1h-1zM16 0h1v1h-1zM19 0h5v1h-5zM26 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM10 1h1v1h-1zM15 1h1v1h-1zM20 1h3v1h-3zM26 1h1v1h-1zM32 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h2v1h-2zM11 2h2v1h-2zM14 2h2v1h-2zM18 2h4v1h-4zM26 2h1v1h-1zM28 2h3v1h-3zM32 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h4v1h-4zM17 3h1v1h-1zM19 3h2v1h-2zM22 3h3v1h-3zM26 3h1v1h-1zM28 3h3v1h-3zM32 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h5v1h-5zM14 4h3v1h-3zM18 4h4v1h-4zM23 4h1v1h-1zM26 4h1v1h-1zM28 4h3v1h-3zM32 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM10 5h1v1h-1zM13 5h1v1h-1zM17 5h2v1h-2zM20 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h7v1h-7zM8 7h1v1h-1zM16 7h1v1h-1zM20 7h2v1h-2zM23 7h1v1h-1zM0 8h1v1h-1zM2 8h5v1h-5zM9 8h5v1h-5zM17 8h2v1h-2zM22 8h3v1h-3zM26 8h5v1h-5zM0 9h2v1h-2zM4 9h1v1h-1zM7 9h1v1h-1zM11 9h3v1h-3zM16 9h5v1h-5zM23 9h1v1h-1zM26 9h2v1h-2zM29 9h2v1h-2zM32 9h1v1h-1zM2 10h1v1h-1zM4 10h3v1h-3zM9 10h2v1h-2zM12 10h5v1h-5zM18 10h1v1h-1zM20 10h2v1h-2zM24 10h3v1h-3zM28 10h1v1h-1zM30 10h2v1h-2zM0 11h1v1h-1zM2 11h3v1h-3zM7 11h1v1h-1zM11 11h1v1h-1zM13 11h1v1h-1zM15 11h2v1h-2zM21 11h3v1h-3zM26 11h1v1h-1zM28 11h3v1h-3zM1 12h1v1h-1zM3 12h2v1h-2zM6 12h3v1h-3zM10 12h1v1h-1zM14 12h4v1h-4zM19 12h2v1h-2zM22 12h4v1h-4zM27 12h3v1h-3zM31 12h1v1h-1zM3 13h2v1h-2zM7 13h1v1h-1zM9 13h1v1h-1zM13 13h1v1h-1zM15 13h1v1h-1zM17 13h8v1h-8zM26 13h1v1h-1zM29 13h4v1h-4zM2 14h3v1h-3zM6 14h1v1h-1zM8 14h1v1h-1zM12 14h1v1h-1zM15 14h3v1h-3zM22 14h1v1h-1zM24 14h3v1h-3zM29 14h3v1h-3zM0 15h1v1h-1zM5 15h1v1h-1zM10 15h1v1h-1zM13 15h1v1h-1zM15 15h1v1h-1zM18 15h2v1h-2zM21 15h6v1h-6zM29 15h2v1h-2zM0 16h1v1h-1zM3 16h1v1h-1zM5 16h2v1h-2zM8 16h4v1h-4zM13 16h3v1h-3zM17 16h1v1h-1zM22 16h1v1h-1zM24 16h2v1h-2zM27 16h3v1h-3zM32 16h1v1h-1zM0 17h2v1h-2zM4 17h1v1h-1zM7 17h2v1h-2zM12 17h2v1h-2zM16 17h12v1h-12zM29 17h2v1h-2zM32 17h1v1h-1zM2 18h1v1h-1zM6 18h2v1h-2zM10 18h8v1h-8zM26 18h3v1h-3zM30 18h2v1h-2zM1 19h1v1h-1zM3 19h3v1h-3zM9 19h1v1h-1zM11 19h1v1h-1zM14 19h3v1h-3zM20 19h4v1h-4zM25 19h1v1h-1zM27 19h6v1h-6zM1 20h2v1h-2zM4 20h7v1h-7zM17 20h1v1h-1zM22 20h1v1h-1zM25 20h1v1h-1zM27 20h3v1h-3zM31 20h2v1h-2zM0 21h1v1h-1zM2 21h1v1h-1zM4 21h2v1h-2zM9 21h1v1h-1zM11 21h2v1h-2zM15 21h2v1h-2zM18 21h6v1h-6zM26 21h1v1h-1zM30 21h1v1h-1zM32 21h1v1h-1zM0 22h1v1h-1zM5 22h4v1h-4zM13 22h2v1h-2zM20 22h1v1h-1zM25 22h1v1h-1zM28 22h1v1h-1zM31 22h1v1h-1zM0 23h1v1h-1zM2 23h4v1h-4zM7 23h1v1h-1zM9 23h6v1h-6zM16 23h1v1h-1zM18 23h1v1h-1zM21 23h2v1h-2zM25 23h2v1h-2zM30 23h2v1h-2zM0 24h1v1h-1zM3 24h4v1h-4zM8 24h2v1h-2zM12 24h3v1h-3zM17 24h1v1h-1zM19 24h1v1h-1zM22 24h1v1h-1zM24 24h5v1h-5zM32 24h1v1h-1zM8 25h1v1h-1zM11 25h1v1h-1zM13 25h1v1h-1zM16 25h9v1h-9zM28 25h1v1h-1zM30 25h1v1h-1zM32 25h1v1h-1zM0 26h7v1h-7zM10 26h1v1h-1zM13 26h1v1h-1zM15 26h3v1h-3zM20 26h5v1h-5zM26 26h1v1h-1zM28 26h1v1h-1zM30 26h2v1h-2zM0 27h1v1h-1zM6 27h1v1h-1zM8 27h3v1h-3zM13 27h2v1h-2zM16 27h1v1h-1zM18 27h1v1h-1zM20 27h2v1h-2zM23 27h2v1h-2zM28 27h4v1h-4zM0 28h1v1h-1zM2 28h3v1h-3zM6 28h1v1h-1zM8 28h2v1h-2zM14 28h1v1h-1zM17 28h2v1h-2zM22 28h1v1h-1zM24 28h6v1h-6zM31 28h2v1h-2zM0 29h1v1h-1zM2 29h3v1h-3zM6 29h1v1h-1zM8 29h4v1h-4zM13 29h1v1h-1zM15 29h1v1h-1zM18 29h6v1h-6zM25 29h1v1h-1zM28 29h2v1h-2zM31 29h2v1h-2zM0 30h1v1h-1zM2 30h3v1h-3zM6 30h1v1h-1zM8 30h3v1h-3zM13 30h1v1h-1zM15 30h2v1h-2zM21 30h7v1h-7zM29 30h2v1h-2zM0 31h1v1h-1zM6 31h1v1h-1zM11 31h2v1h-2zM14 31h1v1h-1zM16 31h1v1h-1zM19 31h1v1h-1zM21 31h1v1h-1zM25 31h1v1h-1zM28 31h3v1h-3zM0 32h7v1h-7zM8 32h4v1h-4zM13 32h1v1h-1zM17 32h2v1h-2zM20 32h1v1h-1zM22 32h6v1h-6zM29 32h1v1h-1zM31 32h1v1h-1z"/></svg></div><p><strong>On a computer?</strong> Scan the code with your phone and get More or Less there.</p></div>
+</div>
+<div class="mrg-pair mrg-visual" role="group" aria-label="Screenshots of the app: main screen and online match">
+<figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1477"><img src="/assets/img/mow-hauptscreen.jpg" width="720" height="1477" loading="lazy" alt="More or Less: main screen with series, points and deck count, a revealed jack of spades and the buttons for lower and higher"></div></div><figcaption>Main screen</figcaption></figure><figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1479"><img src="/assets/img/mow-online-partie.jpg" width="720" height="1479" loading="lazy" alt="More or Less: online match in round 1 of 5 with a revealed ace of hearts and the buttons for lower and higher"></div></div><figcaption>Online match</figcaption></figure>
+</div>
+</div>
+</section>
+
+<section class="mrg-sec mrg-bg-white" aria-labelledby="h-nutzen-en">
+<h2 id="h-nutzen-en">What you get</h2>
+<div class="mrg-cards dl-three">
+<article class="mrg-card"><div class="mrg-ico mrg-ico-l" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="4" y="6" width="11" height="14" rx="2"/><path d="M9 3h9a2 2 0 0 1 2 2v11"/></svg></div><h3>Understood in seconds</h3><p>A card is revealed and you tap MORE or LESS. Guess right and you keep going. Guess wrong and you lose.</p></article><article class="mrg-card"><div class="mrg-ico mrg-ico-t" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14c2.5 0 4.5 2 4.5 5"/></svg></div><h3>Solo, two players or online</h3><p>Single player, two players on one device, or online in 1v1 and 2v2.</p></article><article class="mrg-card"><div class="mrg-ico mrg-ico-y" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H4v1a3 3 0 0 0 4 3M16 6h4v1a3 3 0 0 1-4 3M12 13v4M8 20h8"/></svg></div><h3>Crowns and leaderboard</h3><p>Win online matches to earn crowns and compare yourself on the worldwide leaderboard. Plus skins for your card backs.</p></article>
+</div>
+</section>
+
+<section class="mrg-sec mrg-bg-peach" aria-labelledby="h-shots-en">
+<h2 id="h-shots-en">What More or Less looks like</h2>
+<div class="dl-shots" role="group" tabindex="0" aria-label="More screenshots of the app">
+<figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1479"><img src="/assets/img/mow-spielmodi.jpg" width="720" height="1479" loading="lazy" alt="More or Less: game mode selection with single player, 2 players, online 1v1 and online 2v2"></div></div><figcaption>Game modes</figcaption></figure><figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1479"><img src="/assets/img/mow-2-spieler.jpg" width="720" height="1479" loading="lazy" alt="More or Less: two players on one device, the playing field appears twice and one field is upside down"></div></div><figcaption>2 players on one device</figcaption></figure><figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1479"><img src="/assets/img/mow-bestenliste.jpg" width="720" height="1479" loading="lazy" alt="More or Less: leaderboard with ranks, points and crowns"></div></div><figcaption>Leaderboard</figcaption></figure>
+</div>
+</section>
+
+<section class="mrg-sec mrg-bg-white" aria-labelledby="h-schritte-en">
+<h2 id="h-schritte-en">How it works</h2>
+<ol class="mrg-steps">
+<li><div class="mrg-num" aria-hidden="true">1</div><p><strong>A card is revealed.</strong> You see it and know its value.</p></li><li><div class="mrg-num" aria-hidden="true">2</div><p><strong>You guess.</strong> Is the next card higher or lower? Tap MORE or LESS.</p></li><li><div class="mrg-num" aria-hidden="true">3</div><p><strong>Guess right and play on.</strong> Guess wrong and you lose.</p></li>
+</ol>
+</section>
+
+<section class="mrg-sec mrg-bg-cream" aria-labelledby="h-stores-en">
+<h2 id="h-stores-en">For Android and iOS</h2>
+<div class="mrg-cards">
+<article class="mrg-card dl-card"><h3>Android</h3><p>Get More or Less on Google Play.</p><a class="mrg-btn dl-store-and" href="https://play.google.com/store/apps/details?id=de.mehroderweniger.app&amp;hl=en&amp;referrer=utm_source%3Dmrg_distribution%26utm_medium%3Dlandingpage%26utm_campaign%3Dmehr-oder-weniger%26utm_content%3Den" rel="noopener">Get it on Google Play</a></article><article class="mrg-card dl-card"><h3>iPhone and iPad</h3><p>Get More or Less on the App Store. Requires iOS 18.2 or later.</p><a class="mrg-btn dl-store-ios" href="https://apps.apple.com/us/app/more-or-less-cardgame/id6829194877" rel="noopener">Get it on the App Store</a></article>
+</div>
+</section>
+
+<section class="mrg-sec mrg-bg-white" aria-labelledby="h-faq-en">
+<h2 id="h-faq-en">Frequently asked questions</h2>
+<details class="mrg-faq"><summary>Do I need internet?</summary><div><p>Single player and two players on one device work locally. The online modes 1v1 and 2v2 need an internet connection.</p></div></details><details class="mrg-faq"><summary>Do I need an account?</summary><div><p>For the online features you need a player account with an email address and password. On iOS you can also sign in with Apple.</p></div></details><details class="mrg-faq"><summary>Is there advertising?</summary><div><p>On Android, yes: the ads come from Google AdMob. The iOS version shows no ads.</p></div></details><details class="mrg-faq"><summary>Which devices does it run on?</summary><div><p>On Android (Google Play) and on iPhone and iPad with iOS 18.2 or later (App Store).</p></div></details>
+</section>
+
+<section class="mrg-sec mrg-dark mrg-cta" aria-labelledby="h-cta-en" id="ende-en">
+<h2 id="h-cta-en">Ready for a round?</h2>
+<p class="mrg-lead">Get More or Less on Google Play or the App Store.</p>
+<div class="mrg-btns dl-stores"><a class="mrg-btn dl-store dl-store-and" href="https://play.google.com/store/apps/details?id=de.mehroderweniger.app&amp;hl=en&amp;referrer=utm_source%3Dmrg_distribution%26utm_medium%3Dlandingpage%26utm_campaign%3Dmehr-oder-weniger%26utm_content%3Den" rel="noopener"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg><span class="dl-store-t"><strong>Get it on Google Play</strong><small>For Android</small></span></a><a class="mrg-btn dl-store dl-store-ios" href="https://apps.apple.com/us/app/more-or-less-cardgame/id6829194877" rel="noopener"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg><span class="dl-store-t"><strong>Get it on the App Store</strong><small>For iPhone and iPad, iOS 18.2 or later</small></span></a></div>
+</section>
+</div>
+</div>
+</main>
+<footer class="site-footer dl-footer">
+<div class="footer-in" data-l="de" lang="de">
+<nav aria-label="Rechtliches und Kontakt">
+<ul class="footer-links footer-links-row">
+<li><a href="/impressum/">Impressum</a></li>
+<li><a href="/datenschutz/">Datenschutz</a></li>
+<li><a href="/app-datenschutz/mehr-oder-weniger/">Datenschutz Mehr oder Weniger-App</a></li>
+<li><a href="/kontakt/">Kontakt</a></li>
+</ul>
+</nav>
+<div class="footer-legal">
+<p>Google Play, das Google-Play-Logo und Android sind Marken von Google LLC. Apple und App Store sind Marken bzw. Dienstleistungsmarken von Apple Inc., registriert in den USA und weiteren Ländern. iOS ist eine Marke bzw. eingetragene Marke von Cisco in den USA und weiteren Ländern und wird unter Lizenz verwendet.</p>
+<p class="footer-copy">© 2026 MRGstudios, Einzelunternehmen</p>
+</div>
+</div>
+<div class="footer-in" data-l="en" lang="en">
+<nav aria-label="Legal and contact">
+<ul class="footer-links footer-links-row">
+<li><a href="/impressum/">Impressum (legal notice, in German)</a></li>
+<li><a href="/datenschutz/">Privacy (in German)</a></li>
+<li><a href="/app-datenschutz/mehr-oder-weniger/">More or Less app privacy (in German)</a></li>
+<li><a href="mailto:Info.MRGstudios@web.de">Contact</a></li>
+</ul>
+</nav>
+<div class="footer-legal">
+<p>Google Play and the Google Play logo are trademarks of Google LLC. Android is a trademark of Google LLC. Apple and App Store are service marks of Apple Inc., registered in the U.S. and other countries. iOS is a trademark or registered trademark of Cisco in the U.S. and other countries and is used under license.</p>
+<p class="footer-copy">© 2026 MRGstudios</p>
+</div>
+</div>
+</footer>
+<nav class="dl-bar" data-l="de" lang="de" aria-label="App laden"><a class="mrg-btn dl-store-and" href="https://play.google.com/store/apps/details?id=de.mehroderweniger.app&amp;referrer=utm_source%3Dmrg_distribution%26utm_medium%3Dlandingpage%26utm_campaign%3Dmehr-oder-weniger%26utm_content%3Dde" rel="noopener" aria-label="Bei Google Play laden">Google Play</a><a class="mrg-btn dl-store-ios" href="https://apps.apple.com/de/app/mehr-oder-weniger-kartenspiel/id6829194877" rel="noopener" aria-label="Im App Store laden">App Store</a></nav>
+<nav class="dl-bar" data-l="en" lang="en" aria-label="Get the app"><a class="mrg-btn dl-store-and" href="https://play.google.com/store/apps/details?id=de.mehroderweniger.app&amp;hl=en&amp;referrer=utm_source%3Dmrg_distribution%26utm_medium%3Dlandingpage%26utm_campaign%3Dmehr-oder-weniger%26utm_content%3Den" rel="noopener" aria-label="Get it on Google Play">Google Play</a><a class="mrg-btn dl-store-ios" href="https://apps.apple.com/us/app/more-or-less-cardgame/id6829194877" rel="noopener" aria-label="Get it on the App Store">App Store</a></nav>
+<script>(function(){var d=document.documentElement,T={"de": "Mehr oder Weniger laden: Kartenspiel | MRGstudios", "en": "Get More or Less: Card game | MRGstudios"},bars=document.querySelectorAll(".dl-bar"),btns=document.querySelectorAll(".dl-lang button"),io=null,v={},i;function mark(L){for(i=0;i<btns.length;i++){btns[i].setAttribute("aria-pressed",btns[i].getAttribute("data-set")===L?"true":"false")}}function bars_on(on){for(i=0;i<bars.length;i++){bars[i].classList.toggle("dl-bar-on",on)}}function watch(){if(io){io.disconnect()}v={};var L=d.lang,a=document.getElementById("laden-"+L),z=document.getElementById("ende-"+L);if(!a||!z||!("IntersectionObserver" in window)){bars_on(true);return}io=new IntersectionObserver(function(es){es.forEach(function(e){v[e.target.id]=e.isIntersecting});bars_on(!(v["laden-"+L]||v["ende-"+L]))});io.observe(a);io.observe(z)}function set(L,url){d.className=d.className.replace(/dl-l-(de|en)/,"dl-l-"+L);d.lang=L;document.title=T[L];mark(L);if(url){try{history.replaceState(null,"","?lang="+L+location.hash)}catch(e){}}watch()}for(i=0;i<btns.length;i++){btns[i].addEventListener("click",function(){set(this.getAttribute("data-set"),true)})}set(d.lang,false)})();</script>
+</body>
+</html>

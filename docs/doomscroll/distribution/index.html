@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="de" class="dl-l-de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doomscroll laden: Erst bewegen, dann scrollen | MRGstudios</title>
+<meta name="description" content="Doomscroll sperrt die Apps, die du wählst, sobald deine Zeit abgelaufen ist. Neue Zeit gibt es für Liegestütze, Kniebeugen und Schritte. Für Android und iOS.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://www.mrgstudios.de/doomscroll/distribution/">
+<meta property="og:title" content="Doomscroll laden: Erst bewegen, dann scrollen | MRGstudios">
+<meta property="og:description" content="Doomscroll sperrt die Apps, die du wählst, sobald deine Zeit abgelaufen ist. Neue Zeit gibt es für Liegestütze, Kniebeugen und Schritte. Für Android und iOS.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.mrgstudios.de/doomscroll/distribution/">
+<meta property="og:image" content="https://www.mrgstudios.de/assets/img/og-image.jpg">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:site_name" content="MRGstudios">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Doomscroll laden: Erst bewegen, dann scrollen | MRGstudios">
+<meta name="twitter:description" content="Doomscroll sperrt die Apps, die du wählst, sobald deine Zeit abgelaufen ist. Neue Zeit gibt es für Liegestütze, Kniebeugen und Schritte. Für Android und iOS.">
+<meta name="twitter:image" content="https://www.mrgstudios.de/assets/img/og-image.jpg">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/css/style.css">
+<style>
+html.dl-l-de [data-l="en"],html.dl-l-en [data-l="de"]{display:none!important}
+.site-header .header-in{gap:10px}
+.dl-lang{display:inline-flex;flex:none;border:2px solid var(--navy);border-radius:999px;overflow:hidden;background:#fff}
+.dl-lang button{min-height:44px;min-width:54px;padding:0 14px;border:0;background:transparent;color:var(--navy);font:inherit;font-size:.9375rem;font-weight:800;line-height:1;cursor:pointer}
+.dl-lang button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.dl-lang button:not([aria-pressed="true"]):hover{background:var(--tint-lilac)}
+.dl-lang button:focus-visible{outline-offset:-5px}
+@media (max-width:599px){.site-header a.dl-head-cta{display:none}}
+.dl-app{display:flex;align-items:center;gap:12px;margin:0 0 20px;font-weight:800;font-size:1.125rem;line-height:1.2}
+.dl-app img{width:56px;height:56px;border-radius:14px;box-shadow:0 8px 16px -8px rgba(34,37,97,.5)}
+.dl-app small{display:block;margin-top:2px;font-weight:500;font-size:.875rem;color:var(--muted)}
+.dl-hero{padding-top:28px;padding-bottom:40px}
+@container main (min-width:852px){.dl-hero{padding-top:40px;padding-bottom:52px}}
+.dl-hero h1,.dl-hero .dl-h1{font-size:clamp(2rem,1.3rem + 3vw,3.125rem);font-weight:800;line-height:1.12;letter-spacing:-.025em;text-wrap:balance;margin:0 0 14px;padding:0}
+.dl-hero .mrg-lead{max-width:44ch}
+.dl-hero .mrg-btns{margin:24px 0 14px}
+a.mrg-btn.dl-store{min-height:68px;padding:10px 22px 10px 18px;justify-content:flex-start;gap:12px;text-align:left;flex:1 1 232px}
+a.mrg-btn.dl-store.dl-only{flex:0 1 340px}
+.dl-store-t{display:flex;flex-direction:column;gap:3px;line-height:1.2}
+.dl-store-t strong{font-size:1.0625rem}
+.dl-store-t small{font-size:.875rem;font-weight:500;opacity:.92}
+.dl-ios .dl-store-ios{order:-1}
+.dl-android .dl-store-and{order:-1}
+.dl-ios a.mrg-btn.dl-store-and,.dl-android a.mrg-btn.dl-store-ios:not(.dl-only){background:transparent;color:var(--navy)}
+.dl-ios a.mrg-btn.dl-store-and:hover,.dl-android a.mrg-btn.dl-store-ios:not(.dl-only):hover{background:var(--navy);color:#fff}
+.dl-ios .mrg-dark a.mrg-btn.dl-store-and,.dl-android .mrg-dark a.mrg-btn.dl-store-ios:not(.dl-only){background:transparent;color:#fff;border-color:rgba(255,255,255,.75)}
+.dl-ios .mrg-dark a.mrg-btn.dl-store-and:hover,.dl-android .mrg-dark a.mrg-btn.dl-store-ios:not(.dl-only):hover{background:#fff;color:var(--navy);border-color:#fff}
+.dl-qr{display:none;align-items:center;gap:16px;margin-top:20px;max-width:430px}
+.dl-qr-code{flex:none;width:132px;height:132px;padding:6px;background:#fff;border:1px solid var(--line);border-radius:14px}
+.dl-qr-code svg{display:block;width:100%;height:100%}
+.dl-qr p{margin:0;font-size:.9375rem;line-height:1.45;color:var(--muted)}
+@media (hover:hover) and (pointer:fine) and (min-width:900px){.dl-qr{display:flex}}
+.dl-shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 4px 20px;margin:0 -4px;-webkit-overflow-scrolling:touch}
+.dl-shots .mrg-dev{flex:0 0 min(62%,220px);margin:0;scroll-snap-align:center}
+@container main (min-width:720px){.dl-shots{justify-content:center;overflow:visible;padding-bottom:4px}}
+@container main (min-width:552px) and (max-width:851px){.mrg-cards.dl-three{grid-template-columns:1fr}}
+@container main (min-width:852px){.mrg-cards.dl-three{grid-template-columns:repeat(3,1fr)}}
+.dl-card h3{margin-bottom:6px}
+.dl-card a.mrg-btn{margin-top:18px;width:100%}
+.mrg-cards.dl-one{grid-template-columns:1fr;max-width:480px;margin-left:auto;margin-right:auto}
+.mrg-cta .mrg-btns{margin:28px 0 12px}
+.dl-footer .footer-in{padding-top:28px}
+.dl-footer .footer-links-row{display:flex;flex-wrap:wrap;gap:0 24px}
+.dl-bar{display:none}
+@media (max-width:699px){
+  .dl-bar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:90;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid var(--line);box-shadow:0 -12px 24px -14px rgba(34,37,97,.4);transform:translateY(110%);visibility:hidden}
+  .dl-bar.dl-bar-on{transform:none;visibility:visible}
+  .dl-bar a.mrg-btn{flex:1 1 0;min-height:52px;padding:0 10px;font-size:.9375rem}
+  .dl-footer{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+}
+@media (max-width:699px) and (prefers-reduced-motion:no-preference){.dl-bar{transition:transform .25s ease,visibility .25s}}
+</style>
+<noscript><style>@media (max-width:699px){.dl-bar{transform:none!important;visibility:visible!important}}</style></noscript>
+<script>(function(){var d=document.documentElement,u=navigator.userAgent||"",m=/[?&]lang=(de|en)\b/.exec(location.search),L=m?m[1]:(/^de/i.test(navigator.language||"")?"de":"en"),c="dl-l-"+L;d.lang=L;if(/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1)){c+=" dl-ios"}else if(/Android/.test(u)){c+=" dl-android"}d.className=c})();</script>
+</head>
+<body class="dl">
+<a class="skip-link" data-l="de" lang="de" href="#laden-de">Zu den Download-Knöpfen springen</a>
+<a class="skip-link" data-l="en" lang="en" href="#laden-en">Skip to the download buttons</a>
+<header class="site-header">
+<div class="header-in">
+<a class="brand" href="/"><img src="/assets/img/logo-wortmarke.png" width="400" height="127" alt="MRGstudios Logo"></a>
+<a class="mrg-btn dl-head-cta" data-l="de" lang="de" href="#laden-de">Jetzt laden</a>
+<a class="mrg-btn dl-head-cta" data-l="en" lang="en" href="#laden-en">Get the app</a>
+<div class="dl-lang" role="group" aria-label="Sprache wählen / Choose language">
+<button type="button" data-set="de" lang="de" aria-pressed="true" aria-label="Deutsch">DE</button>
+<button type="button" data-set="en" lang="en" aria-pressed="false" aria-label="English">EN</button>
+</div>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap">
+<div data-l="de" lang="de">
+<section class="mrg-sec mrg-hero mrg-bg-cream dl-hero" aria-labelledby="h-hero-de">
+<div class="mrg-split">
+<div>
+<p class="dl-app"><img src="/assets/img/doomscroll-icon-128.png" width="128" height="128" alt=""><span>Doomscroll<small>von MRGstudios · für Android und iOS</small></span></p>
+<h1 id="h-hero-de">Erst bewegen, dann scrollen.</h1>
+<p class="mrg-lead">Doomscroll sperrt die Apps, die du auswählst, sobald deine Zeit abgelaufen ist. Neue Zeit verdienst du mit Liegestützen, Hampelmännern, Kniebeugen und Schritten.</p>
+<div class="mrg-btns dl-stores" id="laden-de"><a class="mrg-btn dl-store dl-store-and" href="https://play.google.com/store/apps/details?id=com.doomscroll.app.final&amp;referrer=utm_source%3Dmrg_distribution%26utm_medium%3Dlandingpage%26utm_campaign%3Ddoomscroll%26utm_content%3Dde" rel="noopener"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg><span class="dl-store-t"><strong>Bei Google Play laden</strong><small>Für Android</small></span></a><a class="mrg-btn dl-store dl-store-ios" href="https://apps.apple.com/de/app/doomscroll/id6794703606" rel="noopener"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg><span class="dl-store-t"><strong>Im App Store laden</strong><small>Für iOS ab Version 18.2</small></span></a></div>
+<p class="mrg-small mrg-micro">Für Android und iOS (ab iOS 18.2).</p>
+<div class="dl-qr"><div class="dl-qr-code" role="img" aria-label="QR-Code zu dieser Seite: mit dem Handy scannen"><svg viewBox="-2 -2 37 37" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><rect x="-2" y="-2" width="37" height="37" fill="#fff"/><path fill="#15173F" d="M0 0h7v1h-7zM11 0h1v1h-1zM13 0h1v1h-1zM16 0h2v1h-2zM19 0h5v1h-5zM26 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM9 1h1v1h-1zM12 1h6v1h-6zM20 1h3v1h-3zM26 1h1v1h-1zM32 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h1v1h-1zM10 2h1v1h-1zM12 2h2v1h-2zM16 2h7v1h-7zM26 2h1v1h-1zM28 2h3v1h-3zM32 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h2v1h-2zM11 3h1v1h-1zM14 3h1v1h-1zM16 3h1v1h-1zM19 3h2v1h-2zM22 3h2v1h-2zM26 3h1v1h-1zM28 3h3v1h-3zM32 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h3v1h-3zM13 4h1v1h-1zM15 4h1v1h-1zM18 4h1v1h-1zM21 4h3v1h-3zM26 4h1v1h-1zM28 4h3v1h-3zM32 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h2v1h-2zM11 5h2v1h-2zM14 5h5v1h-5zM20 5h1v1h-1zM24 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h7v1h-7zM8 7h3v1h-3zM12 7h1v1h-1zM14 7h2v1h-2zM21 7h1v1h-1zM23 7h2v1h-2zM0 8h1v1h-1zM2 8h5v1h-5zM9 8h1v1h-1zM13 8h3v1h-3zM17 8h2v1h-2zM22 8h1v1h-1zM24 8h1v1h-1zM26 8h5v1h-5zM0 9h1v1h-1zM3 9h2v1h-2zM11 9h1v1h-1zM14 9h1v1h-1zM16 9h1v1h-1zM18 9h4v1h-4zM23 9h1v1h-1zM26 9h2v1h-2zM29 9h2v1h-2zM32 9h1v1h-1zM0 10h1v1h-1zM6 10h1v1h-1zM8 10h2v1h-2zM12 10h1v1h-1zM15 10h2v1h-2zM18 10h1v1h-1zM20 10h3v1h-3zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h2v1h-2zM2 11h2v1h-2zM5 11h1v1h-1zM7 11h1v1h-1zM9 11h3v1h-3zM14 11h1v1h-1zM16 11h1v1h-1zM21 11h1v1h-1zM23 11h1v1h-1zM25 11h1v1h-1zM28 11h3v1h-3zM32 11h1v1h-1zM0 12h2v1h-2zM3 12h1v1h-1zM5 12h2v1h-2zM9 12h1v1h-1zM11 12h2v1h-2zM18 12h2v1h-2zM22 12h4v1h-4zM27 12h3v1h-3zM1 13h4v1h-4zM7 13h1v1h-1zM9 13h1v1h-1zM11 13h1v1h-1zM13 13h5v1h-5zM20 13h2v1h-2zM23 13h1v1h-1zM25 13h2v1h-2zM29 13h1v1h-1zM31 13h2v1h-2zM0 14h3v1h-3zM6 14h2v1h-2zM11 14h4v1h-4zM17 14h1v1h-1zM19 14h1v1h-1zM22 14h1v1h-1zM25 14h3v1h-3zM29 14h1v1h-1zM31 14h1v1h-1zM1 15h3v1h-3zM8 15h2v1h-2zM11 15h2v1h-2zM14 15h1v1h-1zM16 15h1v1h-1zM18 15h5v1h-5zM24 15h3v1h-3zM29 15h2v1h-2zM1 16h1v1h-1zM3 16h1v1h-1zM6 16h2v1h-2zM10 16h2v1h-2zM17 16h1v1h-1zM19 16h1v1h-1zM22 16h4v1h-4zM27 16h2v1h-2zM32 16h1v1h-1zM0 17h1v1h-1zM4 17h2v1h-2zM7 17h1v1h-1zM9 17h1v1h-1zM13 17h2v1h-2zM16 17h5v1h-5zM22 17h6v1h-6zM29 17h4v1h-4zM1 18h3v1h-3zM5 18h5v1h-5zM11 18h2v1h-2zM14 18h2v1h-2zM17 18h1v1h-1zM21 18h1v1h-1zM27 18h2v1h-2zM30 18h2v1h-2zM0 19h6v1h-6zM9 19h1v1h-1zM12 19h1v1h-1zM14 19h5v1h-5zM20 19h4v1h-4zM25 19h8v1h-8zM0 20h5v1h-5zM6 20h3v1h-3zM10 20h1v1h-1zM12 20h5v1h-5zM22 20h1v1h-1zM24 20h2v1h-2zM27 20h3v1h-3zM0 21h1v1h-1zM2 21h1v1h-1zM8 21h4v1h-4zM13 21h1v1h-1zM15 21h1v1h-1zM18 21h1v1h-1zM21 21h1v1h-1zM23 21h1v1h-1zM25 21h2v1h-2zM29 21h1v1h-1zM32 21h1v1h-1zM0 22h1v1h-1zM2 22h1v1h-1zM6 22h2v1h-2zM11 22h1v1h-1zM14 22h3v1h-3zM20 22h1v1h-1zM24 22h2v1h-2zM28 22h1v1h-1zM30 22h2v1h-2zM0 23h1v1h-1zM4 23h2v1h-2zM8 23h2v1h-2zM12 23h4v1h-4zM18 23h9v1h-9zM28 23h3v1h-3zM32 23h1v1h-1zM0 24h1v1h-1zM3 24h5v1h-5zM9 24h2v1h-2zM12 24h4v1h-4zM17 24h1v1h-1zM19 24h1v1h-1zM22 24h1v1h-1zM24 24h5v1h-5zM8 25h1v1h-1zM10 25h5v1h-5zM16 25h1v1h-1zM18 25h3v1h-3zM22 25h3v1h-3zM28 25h1v1h-1zM30 25h1v1h-1zM32 25h1v1h-1zM0 26h7v1h-7zM9 26h4v1h-4zM15 26h2v1h-2zM18 26h1v1h-1zM20 26h1v1h-1zM22 26h3v1h-3zM26 26h1v1h-1zM28 26h1v1h-1zM30 26h2v1h-2zM0 27h1v1h-1zM6 27h1v1h-1zM8 27h1v1h-1zM11 27h3v1h-3zM16 27h1v1h-1zM20 27h5v1h-5zM28 27h5v1h-5zM0 28h1v1h-1zM2 28h3v1h-3zM6 28h1v1h-1zM8 28h1v1h-1zM12 28h1v1h-1zM18 28h1v1h-1zM22 28h1v1h-1zM24 28h6v1h-6zM0 29h1v1h-1zM2 29h3v1h-3zM6 29h1v1h-1zM8 29h1v1h-1zM10 29h1v1h-1zM15 29h2v1h-2zM19 29h1v1h-1zM21 29h1v1h-1zM23 29h1v1h-1zM25 29h1v1h-1zM28 29h2v1h-2zM31 29h2v1h-2zM0 30h1v1h-1zM2 30h3v1h-3zM6 30h1v1h-1zM8 30h1v1h-1zM12 30h3v1h-3zM21 30h7v1h-7zM30 30h1v1h-1zM0 31h1v1h-1zM6 31h1v1h-1zM10 31h1v1h-1zM12 31h1v1h-1zM14 31h1v1h-1zM16 31h1v1h-1zM19 31h3v1h-3zM23 31h1v1h-1zM25 31h1v1h-1zM28 31h1v1h-1zM30 31h1v1h-1zM0 32h7v1h-7zM8 32h3v1h-3zM14 32h1v1h-1zM17 32h4v1h-4zM22 32h3v1h-3zM27 32h1v1h-1zM31 32h1v1h-1z"/></svg></div><p><strong>Am Computer?</strong> Scanne den Code mit deinem Handy und lade Doomscroll dort.</p></div>
+</div>
+<div class="mrg-pair mrg-visual" role="group" aria-label="Doomscroll auf Android und iOS">
+<figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1485"><img src="/assets/img/android-hauptscreen.jpg" width="720" height="1485" loading="lazy" alt="Doomscroll Android: Hauptscreen mit Timer „Verbleibende Zeit“ und Aufgaben für Schritte, Liegestütze und Hampelmänner"></div></div><figcaption>Android</figcaption></figure><figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen mrg-screen-ios" style="aspect-ratio:720/1471"><img src="/assets/img/ios-hauptscreen.jpg" width="720" height="1471" loading="lazy" alt="Doomscroll iOS: Hauptscreen mit Timer „Verbleibende Zeit“ und Aufgaben für Schritte, Liegestütze und Hampelmänner"></div></div><figcaption>iOS</figcaption></figure>
+</div>
+</div>
+</section>
+
+<section class="mrg-sec mrg-bg-white" aria-labelledby="h-nutzen-de">
+<h2 id="h-nutzen-de">Das bekommst du</h2>
+<div class="mrg-cards dl-three">
+<article class="mrg-card"><div class="mrg-ico mrg-ico-l" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div><h3>Du wählst die Sperren</h3><p>Du legst selbst fest, welche Apps Doomscroll sperrt, sobald deine „Verbleibende Zeit“ abgelaufen ist.</p></article><article class="mrg-card"><div class="mrg-ico mrg-ico-y" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Zeit durch Bewegung</h3><p>Liegestütze, Hampelmänner, Kniebeugen und Schritte bringen dir neue Zeit. Zum Beispiel: 5 Liegestütze abgeschlossen = sofort +15 Minuten.</p></article><article class="mrg-card"><div class="mrg-ico mrg-ico-t" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div><h3>Die Kamera zählt mit</h3><p>Die Kamera-Erkennung zählt deine Übungen in Echtzeit. Die Kamerabilder werden weder gespeichert noch übertragen.</p></article>
+</div>
+</section>
+
+<section class="mrg-sec mrg-bg-peach" aria-labelledby="h-shots-de">
+<h2 id="h-shots-de">So sieht Doomscroll aus</h2>
+<div class="dl-shots" role="group" tabindex="0" aria-label="Weitere Screenshots der Android-App">
+<figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1485"><img src="/assets/img/android-punkte.jpg" width="720" height="1485" loading="lazy" alt="Doomscroll Android: Punkte einlösen per Schieberegler (1 Punkt = 1 Minute) und Tagesziele Bronze und Silber"></div></div><figcaption>Punkte einlösen</figcaption></figure><figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1485"><img src="/assets/img/android-bestenliste.jpg" width="720" height="1485" loading="lazy" alt="Doomscroll Android: Bestenliste mit Duell Arena, eigenem Profil und Freundesliste"></div></div><figcaption>Bestenliste und Duelle</figcaption></figure><figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1485"><img src="/assets/img/android-statistiken.jpg" width="720" height="1485" loading="lazy" alt="Doomscroll Android: Statistiken mit Gesamtzahl für Liegestütze, Hampelmänner, Kniebeugen und Schritte"></div></div><figcaption>Statistiken</figcaption></figure>
+</div>
+</section>
+
+<section class="mrg-sec mrg-bg-white" aria-labelledby="h-schritte-de">
+<h2 id="h-schritte-de">In drei Schritten</h2>
+<ol class="mrg-steps">
+<li><div class="mrg-num" aria-hidden="true">1</div><p><strong>Apps wählen.</strong> Du bestimmst selbst, welche Apps Doomscroll sperrt.</p></li><li><div class="mrg-num" aria-hidden="true">2</div><p><strong>Zeit läuft ab.</strong> Ist deine „Verbleibende Zeit“ abgelaufen, blockiert Doomscroll den Zugriff auf diese Apps.</p></li><li><div class="mrg-num" aria-hidden="true">3</div><p><strong>Bewegen und Zeit verdienen.</strong> Mach Liegestütze, Hampelmänner oder Kniebeugen, oder geh Schritte. Schließt du eine Übung ab, wird die Zeit sofort gutgeschrieben.</p></li>
+</ol>
+</section>
+
+<section class="mrg-sec mrg-bg-cream" aria-labelledby="h-stores-de">
+<h2 id="h-stores-de">Für Android und iOS</h2>
+<div class="mrg-cards">
+<article class="mrg-card dl-card"><h3>Android</h3><p>Lade Doomscroll bei Google Play.</p><a class="mrg-btn dl-store-and" href="https://play.google.com/store/apps/details?id=com.doomscroll.app.final&amp;referrer=utm_source%3Dmrg_distribution%26utm_medium%3Dlandingpage%26utm_campaign%3Ddoomscroll%26utm_content%3Dde" rel="noopener">Bei Google Play laden</a></article><article class="mrg-card dl-card"><h3>iOS</h3><p>Lade Doomscroll im App Store. Ab iOS 18.2.</p><a class="mrg-btn dl-store-ios" href="https://apps.apple.com/de/app/doomscroll/id6794703606" rel="noopener">Im App Store laden</a></article>
+</div>
+</section>
+
+<section class="mrg-sec mrg-bg-white" aria-labelledby="h-faq-de">
+<h2 id="h-faq-de">Häufige Fragen</h2>
+<details class="mrg-faq"><summary>Wie verdiene ich neue Zeit?</summary><div><p>Mit Liegestützen, Hampelmännern, Kniebeugen und Schritten. Schließt du eine Übung ab, wird die Zeit sofort gutgeschrieben. Beispiel (Standardstufe): 5 Liegestütze = +15 Minuten.</p></div></details><details class="mrg-faq"><summary>Auf welchen Geräten läuft Doomscroll?</summary><div><p>Auf Android (Google Play) und auf iOS ab Version 18.2 (App Store).</p></div></details><details class="mrg-faq"><summary>Werden meine Kamerabilder gespeichert?</summary><div><p>Nein. Die Kamera-Erkennung zählt deine Übungen in Echtzeit. Die Kamerabilder werden weder gespeichert noch übertragen.</p></div></details><details class="mrg-faq"><summary>Kann ich die Sperren schützen?</summary><div><p>Ja. Im Elternmodus schützt du die App-Sperren mit einer PIN.</p></div></details>
+</section>
+
+<section class="mrg-sec mrg-dark mrg-cta" aria-labelledby="h-cta-de" id="ende-de">
+<h2 id="h-cta-de">Jetzt Doomscroll laden</h2>
+<p class="mrg-lead">Wähle deine Apps, bewege dich und verdiene dir deine Zeit.</p>
+<div class="mrg-btns dl-stores"><a class="mrg-btn dl-store dl-store-and" href="https://play.google.com/store/apps/details?id=com.doomscroll.app.final&amp;referrer=utm_source%3Dmrg_distribution%26utm_medium%3Dlandingpage%26utm_campaign%3Ddoomscroll%26utm_content%3Dde" rel="noopener"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg><span class="dl-store-t"><strong>Bei Google Play laden</strong><small>Für Android</small></span></a><a class="mrg-btn dl-store dl-store-ios" href="https://apps.apple.com/de/app/doomscroll/id6794703606" rel="noopener"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg><span class="dl-store-t"><strong>Im App Store laden</strong><small>Für iOS ab Version 18.2</small></span></a></div>
+</section>
+</div>
+<div data-l="en" lang="en">
+<section class="mrg-sec mrg-hero mrg-bg-cream dl-hero" aria-labelledby="h-hero-en">
+<div class="mrg-split">
+<div>
+<p class="dl-app"><img src="/assets/img/doomscroll-icon-128.png" width="128" height="128" alt=""><span>Doomscroll<small>by MRGstudios · for Android and iOS</small></span></p>
+<p class="dl-h1" role="heading" aria-level="1" id="h-hero-en">Move first. Then scroll.</p>
+<p class="mrg-lead">Doomscroll locks the apps you choose once your time runs out. You earn new time with push-ups, jumping jacks, squats and steps.</p>
+<div class="mrg-btns dl-stores" id="laden-en"><a class="mrg-btn dl-store dl-store-and" href="https://play.google.com/store/apps/details?id=com.doomscroll.app.final&amp;hl=en&amp;referrer=utm_source%3Dmrg_distribution%26utm_medium%3Dlandingpage%26utm_campaign%3Ddoomscroll%26utm_content%3Den" rel="noopener"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg><span class="dl-store-t"><strong>Get it on Google Play</strong><small>For Android</small></span></a><a class="mrg-btn dl-store dl-store-ios" href="https://apps.apple.com/us/app/doomscroll/id6794703606" rel="noopener"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg><span class="dl-store-t"><strong>Get it on the App Store</strong><small>For iOS 18.2 or later</small></span></a></div>
+<p class="mrg-small mrg-micro">Available for Android and iOS (iOS 18.2 or later).</p>
+<div class="dl-qr"><div class="dl-qr-code" role="img" aria-label="QR code for this page: scan it with your phone"><svg viewBox="-2 -2 37 37" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><rect x="-2" y="-2" width="37" height="37" fill="#fff"/><path fill="#15173F" d="M0 0h7v1h-7zM11 0h1v1h-1zM13 0h1v1h-1zM16 0h2v1h-2zM19 0h5v1h-5zM26 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM9 1h1v1h-1zM12 1h6v1h-6zM20 1h3v1h-3zM26 1h1v1h-1zM32 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h1v1h-1zM10 2h1v1h-1zM12 2h2v1h-2zM16 2h7v1h-7zM26 2h1v1h-1zM28 2h3v1h-3zM32 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h2v1h-2zM11 3h1v1h-1zM14 3h1v1h-1zM16 3h1v1h-1zM19 3h2v1h-2zM22 3h2v1h-2zM26 3h1v1h-1zM28 3h3v1h-3zM32 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h3v1h-3zM13 4h1v1h-1zM15 4h1v1h-1zM18 4h1v1h-1zM21 4h3v1h-3zM26 4h1v1h-1zM28 4h3v1h-3zM32 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h2v1h-2zM11 5h2v1h-2zM14 5h5v1h-5zM20 5h1v1h-1zM24 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h7v1h-7zM8 7h3v1h-3zM12 7h1v1h-1zM14 7h2v1h-2zM21 7h1v1h-1zM23 7h2v1h-2zM0 8h1v1h-1zM2 8h5v1h-5zM9 8h1v1h-1zM13 8h3v1h-3zM17 8h2v1h-2zM22 8h1v1h-1zM24 8h1v1h-1zM26 8h5v1h-5zM0 9h1v1h-1zM3 9h2v1h-2zM11 9h1v1h-1zM14 9h1v1h-1zM16 9h1v1h-1zM18 9h4v1h-4zM23 9h1v1h-1zM26 9h2v1h-2zM29 9h2v1h-2zM32 9h1v1h-1zM0 10h1v1h-1zM6 10h1v1h-1zM8 10h2v1h-2zM12 10h1v1h-1zM15 10h2v1h-2zM18 10h1v1h-1zM20 10h3v1h-3zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h2v1h-2zM2 11h2v1h-2zM5 11h1v1h-1zM7 11h1v1h-1zM9 11h3v1h-3zM14 11h1v1h-1zM16 11h1v1h-1zM21 11h1v1h-1zM23 11h1v1h-1zM25 11h1v1h-1zM28 11h3v1h-3zM32 11h1v1h-1zM0 12h2v1h-2zM3 12h1v1h-1zM5 12h2v1h-2zM9 12h1v1h-1zM11 12h2v1h-2zM18 12h2v1h-2zM22 12h4v1h-4zM27 12h3v1h-3zM1 13h4v1h-4zM7 13h1v1h-1zM9 13h1v1h-1zM11 13h1v1h-1zM13 13h5v1h-5zM20 13h2v1h-2zM23 13h1v1h-1zM25 13h2v1h-2zM29 13h1v1h-1zM31 13h2v1h-2zM0 14h3v1h-3zM6 14h2v1h-2zM11 14h4v1h-4zM17 14h1v1h-1zM19 14h1v1h-1zM22 14h1v1h-1zM25 14h3v1h-3zM29 14h1v1h-1zM31 14h1v1h-1zM1 15h3v1h-3zM8 15h2v1h-2zM11 15h2v1h-2zM14 15h1v1h-1zM16 15h1v1h-1zM18 15h5v1h-5zM24 15h3v1h-3zM29 15h2v1h-2zM1 16h1v1h-1zM3 16h1v1h-1zM6 16h2v1h-2zM10 16h2v1h-2zM17 16h1v1h-1zM19 16h1v1h-1zM22 16h4v1h-4zM27 16h2v1h-2zM32 16h1v1h-1zM0 17h1v1h-1zM4 17h2v1h-2zM7 17h1v1h-1zM9 17h1v1h-1zM13 17h2v1h-2zM16 17h5v1h-5zM22 17h6v1h-6zM29 17h4v1h-4zM1 18h3v1h-3zM5 18h5v1h-5zM11 18h2v1h-2zM14 18h2v1h-2zM17 18h1v1h-1zM21 18h1v1h-1zM27 18h2v1h-2zM30 18h2v1h-2zM0 19h6v1h-6zM9 19h1v1h-1zM12 19h1v1h-1zM14 19h5v1h-5zM20 19h4v1h-4zM25 19h8v1h-8zM0 20h5v1h-5zM6 20h3v1h-3zM10 20h1v1h-1zM12 20h5v1h-5zM22 20h1v1h-1zM24 20h2v1h-2zM27 20h3v1h-3zM0 21h1v1h-1zM2 21h1v1h-1zM8 21h4v1h-4zM13 21h1v1h-1zM15 21h1v1h-1zM18 21h1v1h-1zM21 21h1v1h-1zM23 21h1v1h-1zM25 21h2v1h-2zM29 21h1v1h-1zM32 21h1v1h-1zM0 22h1v1h-1zM2 22h1v1h-1zM6 22h2v1h-2zM11 22h1v1h-1zM14 22h3v1h-3zM20 22h1v1h-1zM24 22h2v1h-2zM28 22h1v1h-1zM30 22h2v1h-2zM0 23h1v1h-1zM4 23h2v1h-2zM8 23h2v1h-2zM12 23h4v1h-4zM18 23h9v1h-9zM28 23h3v1h-3zM32 23h1v1h-1zM0 24h1v1h-1zM3 24h5v1h-5zM9 24h2v1h-2zM12 24h4v1h-4zM17 24h1v1h-1zM19 24h1v1h-1zM22 24h1v1h-1zM24 24h5v1h-5zM8 25h1v1h-1zM10 25h5v1h-5zM16 25h1v1h-1zM18 25h3v1h-3zM22 25h3v1h-3zM28 25h1v1h-1zM30 25h1v1h-1zM32 25h1v1h-1zM0 26h7v1h-7zM9 26h4v1h-4zM15 26h2v1h-2zM18 26h1v1h-1zM20 26h1v1h-1zM22 26h3v1h-3zM26 26h1v1h-1zM28 26h1v1h-1zM30 26h2v1h-2zM0 27h1v1h-1zM6 27h1v1h-1zM8 27h1v1h-1zM11 27h3v1h-3zM16 27h1v1h-1zM20 27h5v1h-5zM28 27h5v1h-5zM0 28h1v1h-1zM2 28h3v1h-3zM6 28h1v1h-1zM8 28h1v1h-1zM12 28h1v1h-1zM18 28h1v1h-1zM22 28h1v1h-1zM24 28h6v1h-6zM0 29h1v1h-1zM2 29h3v1h-3zM6 29h1v1h-1zM8 29h1v1h-1zM10 29h1v1h-1zM15 29h2v1h-2zM19 29h1v1h-1zM21 29h1v1h-1zM23 29h1v1h-1zM25 29h1v1h-1zM28 29h2v1h-2zM31 29h2v1h-2zM0 30h1v1h-1zM2 30h3v1h-3zM6 30h1v1h-1zM8 30h1v1h-1zM12 30h3v1h-3zM21 30h7v1h-7zM30 30h1v1h-1zM0 31h1v1h-1zM6 31h1v1h-1zM10 31h1v1h-1zM12 31h1v1h-1zM14 31h1v1h-1zM16 31h1v1h-1zM19 31h3v1h-3zM23 31h1v1h-1zM25 31h1v1h-1zM28 31h1v1h-1zM30 31h1v1h-1zM0 32h7v1h-7zM8 32h3v1h-3zM14 32h1v1h-1zM17 32h4v1h-4zM22 32h3v1h-3zM27 32h1v1h-1zM31 32h1v1h-1z"/></svg></div><p><strong>On a computer?</strong> Scan the code with your phone and get Doomscroll there.</p></div>
+</div>
+<div class="mrg-pair mrg-visual" role="group" aria-label="Doomscroll on Android">
+<figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1616"><img src="/assets/img/doomscroll-en-main.jpg" width="720" height="1616" loading="lazy" alt="Doomscroll on Android: main screen with the timer “Time remaining” and tasks for steps, push-ups, jumping jacks and squats"></div></div><figcaption>Android</figcaption></figure>
+</div>
+</div>
+</section>
+
+<section class="mrg-sec mrg-bg-white" aria-labelledby="h-nutzen-en">
+<h2 id="h-nutzen-en">What you get</h2>
+<div class="mrg-cards dl-three">
+<article class="mrg-card"><div class="mrg-ico mrg-ico-l" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div><h3>You choose the locks</h3><p>You decide which apps Doomscroll locks once your “Time remaining” has run out.</p></article><article class="mrg-card"><div class="mrg-ico mrg-ico-y" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Time through movement</h3><p>Push-ups, jumping jacks, squats and steps earn you new time. For example: finishing 5 push-ups = +15 minutes right away.</p></article><article class="mrg-card"><div class="mrg-ico mrg-ico-t" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div><h3>The camera counts along</h3><p>Camera detection counts your exercises in real time. The camera images are neither stored nor transmitted.</p></article>
+</div>
+</section>
+
+<section class="mrg-sec mrg-bg-white" aria-labelledby="h-schritte-en">
+<h2 id="h-schritte-en">In three steps</h2>
+<ol class="mrg-steps">
+<li><div class="mrg-num" aria-hidden="true">1</div><p><strong>Choose your apps.</strong> You decide which apps Doomscroll locks.</p></li><li><div class="mrg-num" aria-hidden="true">2</div><p><strong>Time runs out.</strong> Once your “Time remaining” is up, Doomscroll blocks access to those apps.</p></li><li><div class="mrg-num" aria-hidden="true">3</div><p><strong>Move and earn time.</strong> Do push-ups, jumping jacks or squats, or walk steps. When you finish an exercise, the time is credited right away.</p></li>
+</ol>
+</section>
+
+<section class="mrg-sec mrg-bg-cream" aria-labelledby="h-stores-en">
+<h2 id="h-stores-en">For Android and iOS</h2>
+<div class="mrg-cards">
+<article class="mrg-card dl-card"><h3>Android</h3><p>Get Doomscroll on Google Play.</p><a class="mrg-btn dl-store-and" href="https://play.google.com/store/apps/details?id=com.doomscroll.app.final&amp;hl=en&amp;referrer=utm_source%3Dmrg_distribution%26utm_medium%3Dlandingpage%26utm_campaign%3Ddoomscroll%26utm_content%3Den" rel="noopener">Get it on Google Play</a></article><article class="mrg-card dl-card"><h3>iOS</h3><p>Get Doomscroll on the App Store. Requires iOS 18.2 or later.</p><a class="mrg-btn dl-store-ios" href="https://apps.apple.com/us/app/doomscroll/id6794703606" rel="noopener">Get it on the App Store</a></article>
+</div>
+</section>
+
+<section class="mrg-sec mrg-bg-white" aria-labelledby="h-faq-en">
+<h2 id="h-faq-en">Frequently asked questions</h2>
+<details class="mrg-faq"><summary>How do I earn new time?</summary><div><p>With push-ups, jumping jacks, squats and steps. When you finish an exercise, the time is credited right away. Example (default level): 5 push-ups = +15 minutes.</p></div></details><details class="mrg-faq"><summary>Which devices does Doomscroll run on?</summary><div><p>On Android (Google Play) and on iOS 18.2 or later (App Store).</p></div></details><details class="mrg-faq"><summary>Are my camera images stored?</summary><div><p>No. Camera detection counts your exercises in real time. The camera images are neither stored nor transmitted.</p></div></details><details class="mrg-faq"><summary>Can I protect the app locks?</summary><div><p>Yes. In Parent Mode you protect the app locks with a PIN.</p></div></details>
+</section>
+
+<section class="mrg-sec mrg-dark mrg-cta" aria-labelledby="h-cta-en" id="ende-en">
+<h2 id="h-cta-en">Get Doomscroll now</h2>
+<p class="mrg-lead">Choose your apps, move, and earn your time.</p>
+<div class="mrg-btns dl-stores"><a class="mrg-btn dl-store dl-store-and" href="https://play.google.com/store/apps/details?id=com.doomscroll.app.final&amp;hl=en&amp;referrer=utm_source%3Dmrg_distribution%26utm_medium%3Dlandingpage%26utm_campaign%3Ddoomscroll%26utm_content%3Den" rel="noopener"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg><span class="dl-store-t"><strong>Get it on Google Play</strong><small>For Android</small></span></a><a class="mrg-btn dl-store dl-store-ios" href="https://apps.apple.com/us/app/doomscroll/id6794703606" rel="noopener"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg><span class="dl-store-t"><strong>Get it on the App Store</strong><small>For iOS 18.2 or later</small></span></a></div>
+</section>
+</div>
+</div>
+</main>
+<footer class="site-footer dl-footer">
+<div class="footer-in" data-l="de" lang="de">
+<nav aria-label="Rechtliches und Kontakt">
+<ul class="footer-links footer-links-row">
+<li><a href="/impressum/">Impressum</a></li>
+<li><a href="/datenschutz/">Datenschutz</a></li>
+<li><a href="/app-datenschutz/doomscroll/">Datenschutz Doomscroll-App</a></li>
+<li><a href="/kontakt/">Kontakt</a></li>
+</ul>
+</nav>
+<div class="footer-legal">
+<p>Google Play, das Google-Play-Logo und Android sind Marken von Google LLC. Apple und App Store sind Marken bzw. Dienstleistungsmarken von Apple Inc., registriert in den USA und weiteren Ländern. iOS ist eine Marke bzw. eingetragene Marke von Cisco in den USA und weiteren Ländern und wird unter Lizenz verwendet.</p>
+<p class="footer-copy">© 2026 MRGstudios, Einzelunternehmen</p>
+</div>
+</div>
+<div class="footer-in" data-l="en" lang="en">
+<nav aria-label="Legal and contact">
+<ul class="footer-links footer-links-row">
+<li><a href="/impressum/">Impressum (legal notice, in German)</a></li>
+<li><a href="/datenschutz/">Privacy (in German)</a></li>
+<li><a href="/app-datenschutz/doomscroll/">Doomscroll app privacy (in German)</a></li>
+<li><a href="mailto:Info.MRGstudios@web.de">Contact</a></li>
+</ul>
+</nav>
+<div class="footer-legal">
+<p>Google Play and the Google Play logo are trademarks of Google LLC. Android is a trademark of Google LLC. Apple and App Store are service marks of Apple Inc., registered in the U.S. and other countries. iOS is a trademark or registered trademark of Cisco in the U.S. and other countries and is used under license.</p>
+<p class="footer-copy">© 2026 MRGstudios</p>
+</div>
+</div>
+</footer>
+<nav class="dl-bar" data-l="de" lang="de" aria-label="App laden"><a class="mrg-btn dl-store-and" href="https://play.google.com/store/apps/details?id=com.doomscroll.app.final&amp;referrer=utm_source%3Dmrg_distribution%26utm_medium%3Dlandingpage%26utm_campaign%3Ddoomscroll%26utm_content%3Dde" rel="noopener" aria-label="Bei Google Play laden">Google Play</a><a class="mrg-btn dl-store-ios" href="https://apps.apple.com/de/app/doomscroll/id6794703606" rel="noopener" aria-label="Im App Store laden">App Store</a></nav>
+<nav class="dl-bar" data-l="en" lang="en" aria-label="Get the app"><a class="mrg-btn dl-store-and" href="https://play.google.com/store/apps/details?id=com.doomscroll.app.final&amp;hl=en&amp;referrer=utm_source%3Dmrg_distribution%26utm_medium%3Dlandingpage%26utm_campaign%3Ddoomscroll%26utm_content%3Den" rel="noopener" aria-label="Get it on Google Play">Google Play</a><a class="mrg-btn dl-store-ios" href="https://apps.apple.com/us/app/doomscroll/id6794703606" rel="noopener" aria-label="Get it on the App Store">App Store</a></nav>
+<script>(function(){var d=document.documentElement,T={"de": "Doomscroll laden: Erst bewegen, dann scrollen | MRGstudios", "en": "Get Doomscroll: Move first, then scroll | MRGstudios"},bars=document.querySelectorAll(".dl-bar"),btns=document.querySelectorAll(".dl-lang button"),io=null,v={},i;function mark(L){for(i=0;i<btns.length;i++){btns[i].setAttribute("aria-pressed",btns[i].getAttribute("data-set")===L?"true":"false")}}function bars_on(on){for(i=0;i<bars.length;i++){bars[i].classList.toggle("dl-bar-on",on)}}function watch(){if(io){io.disconnect()}v={};var L=d.lang,a=document.getElementById("laden-"+L),z=document.getElementById("ende-"+L);if(!a||!z||!("IntersectionObserver" in window)){bars_on(true);return}io=new IntersectionObserver(function(es){es.forEach(function(e){v[e.target.id]=e.isIntersecting});bars_on(!(v["laden-"+L]||v["ende-"+L]))});io.observe(a);io.observe(z)}function set(L,url){d.className=d.className.replace(/dl-l-(de|en)/,"dl-l-"+L);d.lang=L;document.title=T[L];mark(L);if(url){try{history.replaceState(null,"","?lang="+L+location.hash)}catch(e){}}watch()}for(i=0;i<btns.length;i++){btns[i].addEventListener("click",function(){set(this.getAttribute("data-set"),true)})}set(d.lang,false)})();</script>
+</body>
+</html>
