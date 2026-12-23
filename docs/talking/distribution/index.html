@@ -19,6 +19,7 @@
 <meta name="twitter:title" content="Talking laden: Fragen für gute Gespräche | MRGstudios">
 <meta name="twitter:description" content="Talking zieht Fragen und kleine Aufgaben für eure Runde: 2 bis 8 Personen, ein Handy, ohne Konto und ohne Internet. Jetzt im App Store für iPhone und iPad laden.">
 <meta name="twitter:image" content="https://www.mrgstudios.de/assets/img/og-image.jpg">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/css/style.css">
@@ -38,6 +39,17 @@ html.dl-l-de [data-l="en"],html.dl-l-en [data-l="de"]{display:none!important}
 @container main (min-width:852px){.dl-hero{padding-top:40px;padding-bottom:52px}}
 .dl-hero h1,.dl-hero .dl-h1{font-size:clamp(2rem,1.3rem + 3vw,3.125rem);font-weight:800;line-height:1.12;letter-spacing:-.025em;text-wrap:balance;margin:0 0 14px;padding:0}
 .dl-hero .mrg-lead{max-width:44ch}
+.dl-pain{font-size:1.1875rem;font-weight:700;line-height:1.35;margin:0 0 12px;max-width:40ch}
+.dl-trust{display:flex;flex-wrap:wrap;align-items:center;gap:2px 14px;margin:0 0 10px;font-size:.9375rem;font-weight:600;line-height:1.4}
+.dl-stars{--p:100%;display:inline-block;font-size:1.25rem;letter-spacing:2px;line-height:1;background:linear-gradient(90deg,#F2A100 var(--p),#D8D2DC var(--p));-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.dl-stars-sm{font-size:1.0625rem;letter-spacing:1px}
+.dl-quotes{display:grid;gap:12px}
+@container main (min-width:852px){.dl-quotes{grid-template-columns:repeat(3,1fr);gap:16px}}
+.dl-quote{margin:0;padding:22px;background:#fff;border:1px solid var(--line);border-radius:20px}
+.dl-quote blockquote{margin:12px 0 12px;font-size:1.0625rem;line-height:1.5;font-weight:600}
+.dl-quote blockquote p{margin:0}
+.dl-quote figcaption{font-size:.9375rem;color:var(--muted)}
+.dl-proof-sum{margin:16px 0 0}
 .dl-hero .mrg-btns{margin:24px 0 14px}
 a.mrg-btn.dl-store{min-height:68px;padding:10px 22px 10px 18px;justify-content:flex-start;gap:12px;text-align:left;flex:1 1 232px}
 a.mrg-btn.dl-store.dl-only{flex:0 1 340px}
@@ -57,6 +69,8 @@ a.mrg-btn.dl-store.dl-only{flex:0 1 340px}
 @media (hover:hover) and (pointer:fine) and (min-width:900px){.dl-qr{display:flex}}
 .dl-shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 4px 20px;margin:0 -4px;-webkit-overflow-scrolling:touch}
 .dl-shots .mrg-dev{flex:0 0 min(62%,220px);margin:0;scroll-snap-align:center}
+.dl-shots{scrollbar-width:none}
+.dl-shots::-webkit-scrollbar{display:none}
 @container main (min-width:720px){.dl-shots{justify-content:center;overflow:visible;padding-bottom:4px}}
 @container main (min-width:552px) and (max-width:851px){.mrg-cards.dl-three{grid-template-columns:1fr}}
 @container main (min-width:852px){.mrg-cards.dl-three{grid-template-columns:repeat(3,1fr)}}
@@ -74,6 +88,45 @@ a.mrg-btn.dl-store.dl-only{flex:0 1 340px}
   .dl-footer{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
 }
 @media (max-width:699px) and (prefers-reduced-motion:no-preference){.dl-bar{transition:transform .25s ease,visibility .25s}}
+
+/* Smartphone: breiterer Text, kuerzere Seite, kleineres Zweit-Knopf-Paar */
+@media (max-width:699px){
+  .dl-stores-sec{display:none}
+}
+@media (max-width:599px){
+  .wrap{padding-left:8px;padding-right:8px}
+  .site-header .header-in{padding-left:12px;padding-right:12px}
+  .mrg-sec{padding:26px 16px;border-radius:22px;margin-bottom:10px}
+  .mrg-sec h2{font-size:1.5rem;margin-bottom:16px}
+  .dl-hero{padding-top:18px;padding-bottom:26px}
+  .dl-app{margin-bottom:12px;font-size:1.0625rem}
+  .dl-app img{width:48px;height:48px;border-radius:12px}
+  .dl-hero h1,.dl-hero .dl-h1{font-size:2rem;margin-bottom:10px}
+  .dl-hero .mrg-lead{font-size:1.0625rem;line-height:1.45}
+  .dl-pain{font-size:1.0625rem;margin-bottom:8px}
+  .dl-app small{display:none}
+  .dl-quote{padding:18px}
+  .dl-quote blockquote{font-size:1.0625rem}
+  .dl-hero .mrg-btns{margin:18px 0 12px;gap:10px}
+  a.mrg-btn.dl-store{min-height:62px;padding:8px 18px 8px 16px}
+  .dl-ios a.mrg-btn.dl-store-and,.dl-android a.mrg-btn.dl-store-ios:not(.dl-only){min-height:54px}
+  .dl-hero .mrg-micro{font-size:.875rem}
+  .mrg-cta .mrg-btns{margin:20px 0 6px}
+  .dl-shots{gap:12px}
+  details.mrg-faq summary{min-height:52px;font-size:1rem}
+  a,button{-webkit-tap-highlight-color:rgba(34,37,97,.12)}
+}
+@container main (max-width:851px){
+  .mrg-cards.dl-three{gap:10px}
+  .mrg-cards.dl-three .mrg-card{display:grid;grid-template-columns:40px 1fr;column-gap:12px;row-gap:8px;align-items:center;padding:16px}
+  .mrg-cards.dl-three .mrg-ico{width:40px;height:40px;border-radius:12px;margin:0}
+  .mrg-cards.dl-three .mrg-ico svg{width:22px;height:22px}
+  .mrg-cards.dl-three .mrg-card h3{margin:0;font-size:1.0625rem}
+  .mrg-cards.dl-three .mrg-card p{grid-column:1 / -1;font-size:.96875rem;line-height:1.5}
+  .mrg-steps{gap:10px}
+  .mrg-steps li{display:flex;gap:14px;align-items:flex-start;padding:16px}
+  .mrg-steps .mrg-num{flex:none;margin:0;width:36px;height:36px;font-size:1rem}
+}
 </style>
 <noscript><style>@media (max-width:699px){.dl-bar{transform:none!important;visibility:visible!important}}</style></noscript>
 <script>(function(){var d=document.documentElement,u=navigator.userAgent||"",m=/[?&]lang=(de|en)\b/.exec(location.search),L=m?m[1]:(/^de/i.test(navigator.language||"")?"de":"en"),c="dl-l-"+L;d.lang=L;if(/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1)){c+=" dl-ios"}else if(/Android/.test(u)){c+=" dl-android"}d.className=c})();</script>
@@ -106,7 +159,7 @@ a.mrg-btn.dl-store.dl-only{flex:0 1 340px}
 <div class="dl-qr"><div class="dl-qr-code" role="img" aria-label="QR-Code zu dieser Seite: mit dem Handy scannen"><svg viewBox="-2 -2 37 37" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><rect x="-2" y="-2" width="37" height="37" fill="#fff"/><path fill="#15173F" d="M0 0h7v1h-7zM11 0h1v1h-1zM16 0h1v1h-1zM19 0h2v1h-2zM22 0h2v1h-2zM26 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM9 1h2v1h-2zM15 1h1v1h-1zM18 1h1v1h-1zM20 1h1v1h-1zM22 1h1v1h-1zM26 1h1v1h-1zM32 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h2v1h-2zM11 2h2v1h-2zM14 2h3v1h-3zM19 2h4v1h-4zM26 2h1v1h-1zM28 2h3v1h-3zM32 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h2v1h-2zM12 3h1v1h-1zM18 3h2v1h-2zM22 3h3v1h-3zM26 3h1v1h-1zM28 3h3v1h-3zM32 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h2v1h-2zM12 4h5v1h-5zM20 4h2v1h-2zM23 4h1v1h-1zM26 4h1v1h-1zM28 4h3v1h-3zM32 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM11 5h3v1h-3zM17 5h3v1h-3zM26 5h1v1h-1zM32 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h7v1h-7zM8 7h1v1h-1zM11 7h2v1h-2zM14 7h1v1h-1zM16 7h1v1h-1zM19 7h3v1h-3zM24 7h1v1h-1zM0 8h1v1h-1zM2 8h5v1h-5zM10 8h1v1h-1zM13 8h2v1h-2zM17 8h3v1h-3zM22 8h3v1h-3zM26 8h5v1h-5zM3 9h2v1h-2zM8 9h1v1h-1zM13 9h1v1h-1zM16 9h5v1h-5zM23 9h1v1h-1zM26 9h2v1h-2zM29 9h2v1h-2zM32 9h1v1h-1zM0 10h1v1h-1zM6 10h3v1h-3zM12 10h6v1h-6zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM28 10h1v1h-1zM30 10h1v1h-1zM4 11h1v1h-1zM8 11h3v1h-3zM12 11h2v1h-2zM15 11h1v1h-1zM17 11h2v1h-2zM21 11h1v1h-1zM23 11h1v1h-1zM26 11h1v1h-1zM28 11h5v1h-5zM0 12h2v1h-2zM4 12h4v1h-4zM9 12h1v1h-1zM14 12h3v1h-3zM19 12h2v1h-2zM23 12h3v1h-3zM28 12h2v1h-2zM31 12h1v1h-1zM2 13h3v1h-3zM9 13h2v1h-2zM15 13h1v1h-1zM17 13h2v1h-2zM21 13h1v1h-1zM23 13h1v1h-1zM26 13h1v1h-1zM29 13h1v1h-1zM31 13h2v1h-2zM1 14h2v1h-2zM4 14h4v1h-4zM11 14h2v1h-2zM14 14h4v1h-4zM20 14h1v1h-1zM22 14h1v1h-1zM24 14h4v1h-4zM29 14h1v1h-1zM31 14h1v1h-1zM0 15h1v1h-1zM3 15h3v1h-3zM8 15h1v1h-1zM12 15h2v1h-2zM15 15h1v1h-1zM18 15h1v1h-1zM21 15h2v1h-2zM25 15h2v1h-2zM29 15h2v1h-2zM6 16h1v1h-1zM8 16h3v1h-3zM13 16h1v1h-1zM15 16h1v1h-1zM17 16h1v1h-1zM22 16h1v1h-1zM24 16h2v1h-2zM27 16h2v1h-2zM32 16h1v1h-1zM0 17h1v1h-1zM2 17h1v1h-1zM10 17h2v1h-2zM14 17h1v1h-1zM16 17h1v1h-1zM18 17h3v1h-3zM22 17h6v1h-6zM29 17h2v1h-2zM32 17h1v1h-1zM0 18h1v1h-1zM2 18h1v1h-1zM4 18h3v1h-3zM8 18h3v1h-3zM12 18h1v1h-1zM14 18h2v1h-2zM18 18h1v1h-1zM22 18h1v1h-1zM26 18h3v1h-3zM30 18h2v1h-2zM3 19h1v1h-1zM5 19h1v1h-1zM8 19h4v1h-4zM14 19h3v1h-3zM20 19h4v1h-4zM25 19h1v1h-1zM27 19h4v1h-4zM32 19h1v1h-1zM2 20h5v1h-5zM10 20h2v1h-2zM13 20h1v1h-1zM15 20h1v1h-1zM18 20h1v1h-1zM21 20h1v1h-1zM25 20h1v1h-1zM28 20h2v1h-2zM31 20h2v1h-2zM0 21h3v1h-3zM4 21h1v1h-1zM8 21h3v1h-3zM12 21h1v1h-1zM14 21h3v1h-3zM20 21h2v1h-2zM23 21h1v1h-1zM26 21h1v1h-1zM29 21h2v1h-2zM32 21h1v1h-1zM0 22h1v1h-1zM2 22h2v1h-2zM5 22h2v1h-2zM10 22h2v1h-2zM13 22h1v1h-1zM19 22h1v1h-1zM25 22h1v1h-1zM28 22h1v1h-1zM30 22h2v1h-2zM0 23h1v1h-1zM3 23h1v1h-1zM5 23h1v1h-1zM9 23h1v1h-1zM11 23h1v1h-1zM13 23h1v1h-1zM16 23h1v1h-1zM18 23h5v1h-5zM25 23h3v1h-3zM29 23h4v1h-4zM0 24h1v1h-1zM3 24h2v1h-2zM6 24h2v1h-2zM9 24h4v1h-4zM16 24h2v1h-2zM19 24h1v1h-1zM22 24h1v1h-1zM24 24h5v1h-5zM31 24h2v1h-2zM8 25h1v1h-1zM11 25h4v1h-4zM16 25h5v1h-5zM22 25h3v1h-3zM28 25h1v1h-1zM30 25h1v1h-1zM32 25h1v1h-1zM0 26h7v1h-7zM9 26h1v1h-1zM11 26h1v1h-1zM13 26h5v1h-5zM20 26h1v1h-1zM22 26h3v1h-3zM26 26h1v1h-1zM28 26h1v1h-1zM30 26h2v1h-2zM0 27h1v1h-1zM6 27h1v1h-1zM8 27h4v1h-4zM14 27h1v1h-1zM16 27h3v1h-3zM20 27h1v1h-1zM23 27h2v1h-2zM28 27h4v1h-4zM0 28h1v1h-1zM2 28h3v1h-3zM6 28h1v1h-1zM8 28h2v1h-2zM12 28h2v1h-2zM16 28h1v1h-1zM20 28h3v1h-3zM24 28h6v1h-6zM32 28h1v1h-1zM0 29h1v1h-1zM2 29h3v1h-3zM6 29h1v1h-1zM8 29h1v1h-1zM10 29h1v1h-1zM15 29h1v1h-1zM18 29h1v1h-1zM21 29h1v1h-1zM23 29h1v1h-1zM25 29h1v1h-1zM28 29h1v1h-1zM32 29h1v1h-1zM0 30h1v1h-1zM2 30h3v1h-3zM6 30h1v1h-1zM8 30h4v1h-4zM14 30h3v1h-3zM20 30h8v1h-8zM29 30h2v1h-2zM0 31h1v1h-1zM6 31h1v1h-1zM10 31h1v1h-1zM13 31h3v1h-3zM21 31h1v1h-1zM23 31h1v1h-1zM28 31h3v1h-3zM0 32h7v1h-7zM8 32h2v1h-2zM14 32h2v1h-2zM17 32h2v1h-2zM20 32h1v1h-1zM22 32h3v1h-3zM26 32h2v1h-2zM29 32h1v1h-1zM31 32h1v1h-1z"/></svg></div><p><strong>Am Computer?</strong> Scanne den Code mit deinem Handy und lade Talking dort.</p></div>
 </div>
 <div class="mrg-pair mrg-visual" role="group" aria-label="Screenshots der App: Spielkarte mit Spielername und Fragenstapel">
-<figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1565"><img src="/assets/img/talking-spielkarte-name.jpg" width="720" height="1565" loading="lazy" alt="Talking: Spielkarte mit einer Frage, in der der Spielername Ben blau hervorgehoben ist, und dem Hinweis Wischen für die nächste Karte"></div></div><figcaption>Spielkarte mit Spielername</figcaption></figure><figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1565"><img src="/assets/img/talking-fragenstapel.jpg" width="720" height="1565" loading="lazy" alt="Talking: Fragenstapel mit der Auswahl der Talking-Stapel, der Kartenzahl je Stapel und dem Knopf Ansehen"></div></div><figcaption>Fragenstapel</figcaption></figure>
+<figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1565"><img src="/assets/img/talking-spielkarte-name.jpg" srcset="/assets/img/dl/talking-spielkarte-name-480.jpg 480w, /assets/img/talking-spielkarte-name.jpg 720w" sizes="(max-width:699px) 44vw, 230px" width="720" height="1565" loading="lazy" decoding="async" alt="Talking: Spielkarte mit einer Frage, in der der Spielername Ben blau hervorgehoben ist, und dem Hinweis Wischen für die nächste Karte"></div></div><figcaption>Spielkarte mit Spielername</figcaption></figure><figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1565"><img src="/assets/img/talking-fragenstapel.jpg" srcset="/assets/img/dl/talking-fragenstapel-480.jpg 480w, /assets/img/talking-fragenstapel.jpg 720w" sizes="(max-width:699px) 44vw, 230px" width="720" height="1565" loading="lazy" decoding="async" alt="Talking: Fragenstapel mit der Auswahl der Talking-Stapel, der Kartenzahl je Stapel und dem Knopf Ansehen"></div></div><figcaption>Fragenstapel</figcaption></figure>
 </div>
 </div>
 </section>
@@ -121,7 +174,7 @@ a.mrg-btn.dl-store.dl-only{flex:0 1 340px}
 <section class="mrg-sec mrg-bg-peach" aria-labelledby="h-shots-de">
 <h2 id="h-shots-de">So sieht Talking aus</h2>
 <div class="dl-shots" role="group" tabindex="0" aria-label="Weitere Screenshots der App">
-<figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1565"><img src="/assets/img/talking-spieler-anlegen.jpg" width="720" height="1565" loading="lazy" alt="Talking: Bildschirm Spieler mit Namensfeld, sechs Avataren, dem Knopf Foto aufnehmen, dem Hinweis, dass Fotos nur auf dem Gerät bleiben, und dem Knopf Speichern"></div></div><figcaption>Spieler anlegen</figcaption></figure><figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1565"><img src="/assets/img/talking-spielerliste.jpg" width="720" height="1565" loading="lazy" alt="Talking: Spielerliste mit den Testspielern Ada und Ben, Häkchen für spielt mit und dem Knopf Spieler hinzufügen"></div></div><figcaption>Spielerliste</figcaption></figure><figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1565"><img src="/assets/img/talking-spielkarte.jpg" width="720" height="1565" loading="lazy" alt="Talking: Spielkarte mit einer Frage und dem Hinweis Wischen für die nächste Karte"></div></div><figcaption>Spielkarte</figcaption></figure>
+<figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1565"><img src="/assets/img/talking-spieler-anlegen.jpg" srcset="/assets/img/dl/talking-spieler-anlegen-480.jpg 480w, /assets/img/talking-spieler-anlegen.jpg 720w" sizes="(max-width:699px) 62vw, 220px" width="720" height="1565" loading="lazy" decoding="async" alt="Talking: Bildschirm Spieler mit Namensfeld, sechs Avataren, dem Knopf Foto aufnehmen, dem Hinweis, dass Fotos nur auf dem Gerät bleiben, und dem Knopf Speichern"></div></div><figcaption>Spieler anlegen</figcaption></figure><figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1565"><img src="/assets/img/talking-spielerliste.jpg" srcset="/assets/img/dl/talking-spielerliste-480.jpg 480w, /assets/img/talking-spielerliste.jpg 720w" sizes="(max-width:699px) 62vw, 220px" width="720" height="1565" loading="lazy" decoding="async" alt="Talking: Spielerliste mit den Testspielern Ada und Ben, Häkchen für spielt mit und dem Knopf Spieler hinzufügen"></div></div><figcaption>Spielerliste</figcaption></figure><figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1565"><img src="/assets/img/talking-spielkarte.jpg" srcset="/assets/img/dl/talking-spielkarte-480.jpg 480w, /assets/img/talking-spielkarte.jpg 720w" sizes="(max-width:699px) 62vw, 220px" width="720" height="1565" loading="lazy" decoding="async" alt="Talking: Spielkarte mit einer Frage und dem Hinweis Wischen für die nächste Karte"></div></div><figcaption>Spielkarte</figcaption></figure>
 </div>
 </section>
 
@@ -132,7 +185,7 @@ a.mrg-btn.dl-store.dl-only{flex:0 1 340px}
 </ol>
 </section>
 
-<section class="mrg-sec mrg-bg-cream" aria-labelledby="h-stores-de">
+<section class="mrg-sec mrg-bg-cream dl-stores-sec" aria-labelledby="h-stores-de">
 <h2 id="h-stores-de">Für iPhone und iPad</h2>
 <div class="mrg-cards dl-one">
 <article class="mrg-card dl-card"><h3>iPhone und iPad</h3><p>Lade Talking im App Store. Ab iOS 18.2. Eine Android-Version ist noch nicht veröffentlicht.</p><a class="mrg-btn dl-store-ios dl-only" href="https://apps.apple.com/de/app/talking/id6844000379" rel="noopener">Im App Store laden</a></article>
@@ -162,7 +215,7 @@ a.mrg-btn.dl-store.dl-only{flex:0 1 340px}
 <div class="dl-qr"><div class="dl-qr-code" role="img" aria-label="QR code for this page: scan it with your phone"><svg viewBox="-2 -2 37 37" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><rect x="-2" y="-2" width="37" height="37" fill="#fff"/><path fill="#15173F" d="M0 0h7v1h-7zM11 0h1v1h-1zM16 0h1v1h-1zM19 0h2v1h-2zM22 0h2v1h-2zM26 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM9 1h2v1h-2zM15 1h1v1h-1zM18 1h1v1h-1zM20 1h1v1h-1zM22 1h1v1h-1zM26 1h1v1h-1zM32 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h2v1h-2zM11 2h2v1h-2zM14 2h3v1h-3zM19 2h4v1h-4zM26 2h1v1h-1zM28 2h3v1h-3zM32 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h2v1h-2zM12 3h1v1h-1zM18 3h2v1h-2zM22 3h3v1h-3zM26 3h1v1h-1zM28 3h3v1h-3zM32 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h2v1h-2zM12 4h5v1h-5zM20 4h2v1h-2zM23 4h1v1h-1zM26 4h1v1h-1zM28 4h3v1h-3zM32 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM11 5h3v1h-3zM17 5h3v1h-3zM26 5h1v1h-1zM32 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h7v1h-7zM8 7h1v1h-1zM11 7h2v1h-2zM14 7h1v1h-1zM16 7h1v1h-1zM19 7h3v1h-3zM24 7h1v1h-1zM0 8h1v1h-1zM2 8h5v1h-5zM10 8h1v1h-1zM13 8h2v1h-2zM17 8h3v1h-3zM22 8h3v1h-3zM26 8h5v1h-5zM3 9h2v1h-2zM8 9h1v1h-1zM13 9h1v1h-1zM16 9h5v1h-5zM23 9h1v1h-1zM26 9h2v1h-2zM29 9h2v1h-2zM32 9h1v1h-1zM0 10h1v1h-1zM6 10h3v1h-3zM12 10h6v1h-6zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM28 10h1v1h-1zM30 10h1v1h-1zM4 11h1v1h-1zM8 11h3v1h-3zM12 11h2v1h-2zM15 11h1v1h-1zM17 11h2v1h-2zM21 11h1v1h-1zM23 11h1v1h-1zM26 11h1v1h-1zM28 11h5v1h-5zM0 12h2v1h-2zM4 12h4v1h-4zM9 12h1v1h-1zM14 12h3v1h-3zM19 12h2v1h-2zM23 12h3v1h-3zM28 12h2v1h-2zM31 12h1v1h-1zM2 13h3v1h-3zM9 13h2v1h-2zM15 13h1v1h-1zM17 13h2v1h-2zM21 13h1v1h-1zM23 13h1v1h-1zM26 13h1v1h-1zM29 13h1v1h-1zM31 13h2v1h-2zM1 14h2v1h-2zM4 14h4v1h-4zM11 14h2v1h-2zM14 14h4v1h-4zM20 14h1v1h-1zM22 14h1v1h-1zM24 14h4v1h-4zM29 14h1v1h-1zM31 14h1v1h-1zM0 15h1v1h-1zM3 15h3v1h-3zM8 15h1v1h-1zM12 15h2v1h-2zM15 15h1v1h-1zM18 15h1v1h-1zM21 15h2v1h-2zM25 15h2v1h-2zM29 15h2v1h-2zM6 16h1v1h-1zM8 16h3v1h-3zM13 16h1v1h-1zM15 16h1v1h-1zM17 16h1v1h-1zM22 16h1v1h-1zM24 16h2v1h-2zM27 16h2v1h-2zM32 16h1v1h-1zM0 17h1v1h-1zM2 17h1v1h-1zM10 17h2v1h-2zM14 17h1v1h-1zM16 17h1v1h-1zM18 17h3v1h-3zM22 17h6v1h-6zM29 17h2v1h-2zM32 17h1v1h-1zM0 18h1v1h-1zM2 18h1v1h-1zM4 18h3v1h-3zM8 18h3v1h-3zM12 18h1v1h-1zM14 18h2v1h-2zM18 18h1v1h-1zM22 18h1v1h-1zM26 18h3v1h-3zM30 18h2v1h-2zM3 19h1v1h-1zM5 19h1v1h-1zM8 19h4v1h-4zM14 19h3v1h-3zM20 19h4v1h-4zM25 19h1v1h-1zM27 19h4v1h-4zM32 19h1v1h-1zM2 20h5v1h-5zM10 20h2v1h-2zM13 20h1v1h-1zM15 20h1v1h-1zM18 20h1v1h-1zM21 20h1v1h-1zM25 20h1v1h-1zM28 20h2v1h-2zM31 20h2v1h-2zM0 21h3v1h-3zM4 21h1v1h-1zM8 21h3v1h-3zM12 21h1v1h-1zM14 21h3v1h-3zM20 21h2v1h-2zM23 21h1v1h-1zM26 21h1v1h-1zM29 21h2v1h-2zM32 21h1v1h-1zM0 22h1v1h-1zM2 22h2v1h-2zM5 22h2v1h-2zM10 22h2v1h-2zM13 22h1v1h-1zM19 22h1v1h-1zM25 22h1v1h-1zM28 22h1v1h-1zM30 22h2v1h-2zM0 23h1v1h-1zM3 23h1v1h-1zM5 23h1v1h-1zM9 23h1v1h-1zM11 23h1v1h-1zM13 23h1v1h-1zM16 23h1v1h-1zM18 23h5v1h-5zM25 23h3v1h-3zM29 23h4v1h-4zM0 24h1v1h-1zM3 24h2v1h-2zM6 24h2v1h-2zM9 24h4v1h-4zM16 24h2v1h-2zM19 24h1v1h-1zM22 24h1v1h-1zM24 24h5v1h-5zM31 24h2v1h-2zM8 25h1v1h-1zM11 25h4v1h-4zM16 25h5v1h-5zM22 25h3v1h-3zM28 25h1v1h-1zM30 25h1v1h-1zM32 25h1v1h-1zM0 26h7v1h-7zM9 26h1v1h-1zM11 26h1v1h-1zM13 26h5v1h-5zM20 26h1v1h-1zM22 26h3v1h-3zM26 26h1v1h-1zM28 26h1v1h-1zM30 26h2v1h-2zM0 27h1v1h-1zM6 27h1v1h-1zM8 27h4v1h-4zM14 27h1v1h-1zM16 27h3v1h-3zM20 27h1v1h-1zM23 27h2v1h-2zM28 27h4v1h-4zM0 28h1v1h-1zM2 28h3v1h-3zM6 28h1v1h-1zM8 28h2v1h-2zM12 28h2v1h-2zM16 28h1v1h-1zM20 28h3v1h-3zM24 28h6v1h-6zM32 28h1v1h-1zM0 29h1v1h-1zM2 29h3v1h-3zM6 29h1v1h-1zM8 29h1v1h-1zM10 29h1v1h-1zM15 29h1v1h-1zM18 29h1v1h-1zM21 29h1v1h-1zM23 29h1v1h-1zM25 29h1v1h-1zM28 29h1v1h-1zM32 29h1v1h-1zM0 30h1v1h-1zM2 30h3v1h-3zM6 30h1v1h-1zM8 30h4v1h-4zM14 30h3v1h-3zM20 30h8v1h-8zM29 30h2v1h-2zM0 31h1v1h-1zM6 31h1v1h-1zM10 31h1v1h-1zM13 31h3v1h-3zM21 31h1v1h-1zM23 31h1v1h-1zM28 31h3v1h-3zM0 32h7v1h-7zM8 32h2v1h-2zM14 32h2v1h-2zM17 32h2v1h-2zM20 32h1v1h-1zM22 32h3v1h-3zM26 32h2v1h-2zM29 32h1v1h-1zM31 32h1v1h-1z"/></svg></div><p><strong>On a computer?</strong> Scan the code with your phone and get Talking there.</p></div>
 </div>
 <div class="mrg-pair mrg-visual" role="group" aria-label="Screenshots of the app: card with a player name and question decks">
-<figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1564"><img src="/assets/img/talking-en-4_card.jpg" width="720" height="1564" loading="lazy" alt="Talking: card “Take a guess!” with the question “Which pair of shoes describes Ben best?”, the name Ben highlighted in blue and the hint to swipe for the next card"></div></div><figcaption>Card with a player name</figcaption></figure><figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1564"><img src="/assets/img/talking-en-3_decks.jpg" width="720" height="1564" loading="lazy" alt="Talking: question decks screen with the Talking decks, the number of cards per deck and a View button for each deck"></div></div><figcaption>Question decks</figcaption></figure>
+<figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1564"><img src="/assets/img/talking-en-4_card.jpg" srcset="/assets/img/dl/talking-en-4_card-480.jpg 480w, /assets/img/talking-en-4_card.jpg 720w" sizes="(max-width:699px) 44vw, 230px" width="720" height="1564" loading="lazy" decoding="async" alt="Talking: card “Take a guess!” with the question “Which pair of shoes describes Ben best?”, the name Ben highlighted in blue and the hint to swipe for the next card"></div></div><figcaption>Card with a player name</figcaption></figure><figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1564"><img src="/assets/img/talking-en-3_decks.jpg" srcset="/assets/img/dl/talking-en-3_decks-480.jpg 480w, /assets/img/talking-en-3_decks.jpg 720w" sizes="(max-width:699px) 44vw, 230px" width="720" height="1564" loading="lazy" decoding="async" alt="Talking: question decks screen with the Talking decks, the number of cards per deck and a View button for each deck"></div></div><figcaption>Question decks</figcaption></figure>
 </div>
 </div>
 </section>
@@ -177,7 +230,7 @@ a.mrg-btn.dl-store.dl-only{flex:0 1 340px}
 <section class="mrg-sec mrg-bg-peach" aria-labelledby="h-shots-en">
 <h2 id="h-shots-en">What Talking looks like</h2>
 <div class="dl-shots" role="group" tabindex="0" aria-label="More screenshots of the app">
-<figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1564"><img src="/assets/img/talking-en-2_players.jpg" width="720" height="1564" loading="lazy" alt="Talking: players screen with the test players Ada and Ben, checkmarks for who is playing and the Add player button"></div></div><figcaption>Players</figcaption></figure><figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1564"><img src="/assets/img/talking-en-5_card2.jpg" width="720" height="1564" loading="lazy" alt="Talking: card “Looking back” with a question and the hint to swipe for the next card"></div></div><figcaption>Card</figcaption></figure><figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1564"><img src="/assets/img/talking-en-1_home.jpg" width="720" height="1564" loading="lazy" alt="Talking: start screen with the buttons Add players, Choose decks and Play now"></div></div><figcaption>Start screen</figcaption></figure>
+<figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1564"><img src="/assets/img/talking-en-2_players.jpg" srcset="/assets/img/dl/talking-en-2_players-480.jpg 480w, /assets/img/talking-en-2_players.jpg 720w" sizes="(max-width:699px) 62vw, 220px" width="720" height="1564" loading="lazy" decoding="async" alt="Talking: players screen with the test players Ada and Ben, checkmarks for who is playing and the Add player button"></div></div><figcaption>Players</figcaption></figure><figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1564"><img src="/assets/img/talking-en-5_card2.jpg" srcset="/assets/img/dl/talking-en-5_card2-480.jpg 480w, /assets/img/talking-en-5_card2.jpg 720w" sizes="(max-width:699px) 62vw, 220px" width="720" height="1564" loading="lazy" decoding="async" alt="Talking: card “Looking back” with a question and the hint to swipe for the next card"></div></div><figcaption>Card</figcaption></figure><figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1564"><img src="/assets/img/talking-en-1_home.jpg" srcset="/assets/img/dl/talking-en-1_home-480.jpg 480w, /assets/img/talking-en-1_home.jpg 720w" sizes="(max-width:699px) 62vw, 220px" width="720" height="1564" loading="lazy" decoding="async" alt="Talking: start screen with the buttons Add players, Choose decks and Play now"></div></div><figcaption>Start screen</figcaption></figure>
 </div>
 </section>
 
@@ -188,7 +241,7 @@ a.mrg-btn.dl-store.dl-only{flex:0 1 340px}
 </ol>
 </section>
 
-<section class="mrg-sec mrg-bg-cream" aria-labelledby="h-stores-en">
+<section class="mrg-sec mrg-bg-cream dl-stores-sec" aria-labelledby="h-stores-en">
 <h2 id="h-stores-en">For iPhone and iPad</h2>
 <div class="mrg-cards dl-one">
 <article class="mrg-card dl-card"><h3>iPhone and iPad</h3><p>Get Talking on the App Store. Requires iOS 18.2 or later. An Android version has not been released yet.</p><a class="mrg-btn dl-store-ios dl-only" href="https://apps.apple.com/us/app/talking/id6844000379" rel="noopener">Get it on the App Store</a></article>
