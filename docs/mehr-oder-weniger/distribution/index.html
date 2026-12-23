@@ -80,6 +80,15 @@ a.mrg-btn.dl-store.dl-only{flex:0 1 340px}
 .mrg-cta .mrg-btns{margin:28px 0 12px}
 .dl-footer .footer-in{padding-top:28px}
 .dl-footer .footer-links-row{display:flex;flex-wrap:wrap;gap:0 24px}
+.dl-consent{display:none;position:fixed;z-index:200;left:8px;right:8px;top:8px;padding:12px 14px;background:#fff;border:2px solid var(--navy);border-radius:18px;box-shadow:0 18px 40px -12px rgba(34,37,97,.45)}
+.dl-consent-open .dl-consent{display:block}
+.dl-consent-open .dl-bar{display:none!important}
+.dl-consent-t{margin:0 0 4px;font-weight:800;font-size:1.0625rem}
+.dl-consent-x{margin:0 0 10px;font-size:.8125rem;line-height:1.4;color:var(--muted)}
+@media (min-width:700px){.dl-consent-x{font-size:.875rem;line-height:1.45}}
+.dl-consent-b{display:flex;gap:10px}
+.dl-consent-b button.mrg-btn{flex:1 1 0;min-height:46px;padding:0 12px;font-size:.9375rem}
+@media (min-width:700px){.dl-consent{left:auto;right:16px;top:auto;bottom:16px;padding:14px 16px;width:440px}}
 .dl-bar{display:none}
 @media (max-width:699px){
   .dl-bar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:90;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid var(--line);box-shadow:0 -12px 24px -14px rgba(34,37,97,.4);transform:translateY(110%);visibility:hidden}
@@ -269,6 +278,7 @@ a.mrg-btn.dl-store.dl-only{flex:0 1 340px}
 <li><a href="/datenschutz/">Datenschutz</a></li>
 <li><a href="/app-datenschutz/mehr-oder-weniger/">Datenschutz Mehr oder Weniger-App</a></li>
 <li><a href="/kontakt/">Kontakt</a></li>
+
 </ul>
 </nav>
 <div class="footer-legal">
@@ -283,6 +293,7 @@ a.mrg-btn.dl-store.dl-only{flex:0 1 340px}
 <li><a href="/datenschutz/">Privacy (in German)</a></li>
 <li><a href="/app-datenschutz/mehr-oder-weniger/">More or Less app privacy (in German)</a></li>
 <li><a href="mailto:Info.MRGstudios@web.de">Contact</a></li>
+
 </ul>
 </nav>
 <div class="footer-legal">
@@ -291,8 +302,11 @@ a.mrg-btn.dl-store.dl-only{flex:0 1 340px}
 </div>
 </div>
 </footer>
+
+
 <nav class="dl-bar" data-l="de" lang="de" aria-label="App laden"><a class="mrg-btn dl-store-and" href="https://play.google.com/store/apps/details?id=de.mehroderweniger.app&amp;referrer=utm_source%3Dmrg_distribution%26utm_medium%3Dlandingpage%26utm_campaign%3Dmehr-oder-weniger%26utm_content%3Dde" rel="noopener" aria-label="Bei Google Play laden">Google Play</a><a class="mrg-btn dl-store-ios" href="https://apps.apple.com/de/app/mehr-oder-weniger-kartenspiel/id6829194877" rel="noopener" aria-label="Im App Store laden">App Store</a></nav>
 <nav class="dl-bar" data-l="en" lang="en" aria-label="Get the app"><a class="mrg-btn dl-store-and" href="https://play.google.com/store/apps/details?id=de.mehroderweniger.app&amp;hl=en&amp;referrer=utm_source%3Dmrg_distribution%26utm_medium%3Dlandingpage%26utm_campaign%3Dmehr-oder-weniger%26utm_content%3Den" rel="noopener" aria-label="Get it on Google Play">Google Play</a><a class="mrg-btn dl-store-ios" href="https://apps.apple.com/us/app/more-or-less-cardgame/id6829194877" rel="noopener" aria-label="Get it on the App Store">App Store</a></nav>
-<script>(function(){var d=document.documentElement,T={"de": "Mehr oder Weniger laden: Kartenspiel | MRGstudios", "en": "Get More or Less: Card game | MRGstudios"},bars=document.querySelectorAll(".dl-bar"),btns=document.querySelectorAll(".dl-lang button"),io=null,v={},i;function mark(L){for(i=0;i<btns.length;i++){btns[i].setAttribute("aria-pressed",btns[i].getAttribute("data-set")===L?"true":"false")}}function bars_on(on){for(i=0;i<bars.length;i++){bars[i].classList.toggle("dl-bar-on",on)}}function watch(){if(io){io.disconnect()}v={};var L=d.lang,a=document.getElementById("laden-"+L),z=document.getElementById("ende-"+L);if(!a||!z||!("IntersectionObserver" in window)){bars_on(true);return}io=new IntersectionObserver(function(es){es.forEach(function(e){v[e.target.id]=e.isIntersecting});bars_on(!(v["laden-"+L]||v["ende-"+L]))});io.observe(a);io.observe(z)}function set(L,url){d.className=d.className.replace(/dl-l-(de|en)/,"dl-l-"+L);d.lang=L;document.title=T[L];mark(L);if(url){try{history.replaceState(null,"","?lang="+L+location.hash)}catch(e){}}watch()}for(i=0;i<btns.length;i++){btns[i].addEventListener("click",function(){set(this.getAttribute("data-set"),true)})}set(d.lang,false)})();</script>
+<script>(function(){var d=document.documentElement,T={"de": "Mehr oder Weniger laden: Kartenspiel | MRGstudios", "en": "Get More or Less: Card game | MRGstudios"},bars=document.querySelectorAll(".dl-bar"),btns=document.querySelectorAll(".dl-lang button"),io=null,v={},i;function mark(L){for(i=0;i<btns.length;i++){btns[i].setAttribute("aria-pressed",btns[i].getAttribute("data-set")===L?"true":"false")}}function bars_on(on){for(i=0;i<bars.length;i++){bars[i].classList.toggle("dl-bar-on",on)}}function watch(){if(io){io.disconnect()}v={};var L=d.lang,a=document.getElementById("laden-"+L),z=document.getElementById("ende-"+L);if(!a||!z||!("IntersectionObserver" in window)){bars_on(true);return}io=new IntersectionObserver(function(es){es.forEach(function(e){v[e.target.id]=e.isIntersecting});bars_on(!(v["laden-"+L]||v["ende-"+L]))});io.observe(a);io.observe(z)}function set(L,url){d.className=d.className.replace(/dl-l-(de|en)/,"dl-l-"+L);d.lang=L;document.title=T[L];mark(L);if(url){try{var U=new URL(location.href);U.searchParams.set("lang",L);history.replaceState(null,"",U.pathname+U.search+U.hash)}catch(e){}}watch()}for(i=0;i<btns.length;i++){btns[i].addEventListener("click",function(){set(this.getAttribute("data-set"),true)})}set(d.lang,false)})();</script>
+
 </body>
 </html>
