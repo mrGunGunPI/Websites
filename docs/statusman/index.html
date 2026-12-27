@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statusman: Strichmännchen für die Statusleiste | MRGstudios</title>
+<meta name="description" content="Statusman ist eine Android-App in Arbeit: Ein Strichmännchen lebt in deiner Statusleiste, reagiert auf dein Handy und macht zwischendurch Sport. Noch nicht veröffentlicht.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.mrgstudios.de/statusman/">
+<meta property="og:title" content="Statusman: Strichmännchen für die Statusleiste | MRGstudios">
+<meta property="og:description" content="Statusman ist eine Android-App in Arbeit: Ein Strichmännchen lebt in deiner Statusleiste, reagiert auf dein Handy und macht zwischendurch Sport. Noch nicht veröffentlicht.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.mrgstudios.de/statusman/">
+<meta property="og:image" content="https://www.mrgstudios.de/assets/img/og-image.jpg">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="MRGstudios">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Statusman: Strichmännchen für die Statusleiste | MRGstudios">
+<meta name="twitter:description" content="Statusman ist eine Android-App in Arbeit: Ein Strichmännchen lebt in deiner Statusleiste, reagiert auf dein Handy und macht zwischendurch Sport. Noch nicht veröffentlicht.">
+<meta name="twitter:image" content="https://www.mrgstudios.de/assets/img/og-image.jpg">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/css/style.css">
+<style>
+.sm-status{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 18px;padding:5px 14px 5px 5px;border-radius:999px;background:var(--tint-yellow);font-weight:700;font-size:.9375rem;line-height:1.3}
+.sm-status b{background:var(--navy);color:#fff;border-radius:999px;padding:4px 12px;font-weight:800}
+.sm-strips{display:grid;gap:22px}
+.sm-strips figure{margin:0}
+.sm-strips img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.sm-strips figcaption{margin-top:8px;font-size:.9375rem;color:var(--muted)}
+@container main (min-width:852px){.sm-strips{grid-template-columns:1fr 1fr;align-items:start}}
+.sm-list{margin:0;padding-left:1.25em}
+.sm-list li{margin:0 0 8px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.mrgstudios.de/#organization",
+      "name": "MRGstudios",
+      "url": "https://www.mrgstudios.de/",
+      "email": "Info.MRGstudios@web.de",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "Info.MRGstudios@web.de"
+      },
+      "sameAs": [
+        "https://www.youtube.com/@MRGstudios_Official",
+        "https://www.tiktok.com/@mrgstudios",
+        "https://www.instagram.com/mrg_studios_/",
+        "https://www.instagram.com/mrgstudios_official/",
+        "https://www.facebook.com/people/Jan-Bubert/61595889657884/"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.mrgstudios.de/statusman/#webpage",
+      "url": "https://www.mrgstudios.de/statusman/",
+      "name": "Statusman: Strichmännchen für die Statusleiste | MRGstudios",
+      "description": "Statusman ist eine Android-App in Arbeit: Ein Strichmännchen lebt in deiner Statusleiste, reagiert auf dein Handy und macht zwischendurch Sport. Noch nicht veröffentlicht.",
+      "inLanguage": "de"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+<header class="site-header">
+<div class="header-in">
+<a class="brand" href="/"><img src="/assets/img/logo-wortmarke.png" width="400" height="127" alt="MRGstudios Logo mit farbigem MRG-Monogramm und der Wortmarke MRGstudios in Dunkelblau"></a>
+<nav class="nav-desktop" aria-label="Hauptmenü">
+<ul class="nav-list">
+<li><a href="/">Home</a></li>
+<li><a href="/#apps" aria-current="true">Apps</a></li>
+<li><a href="/unsere-services/">Unsere Services</a></li>
+<li><a href="/neues/">Updates</a></li>
+<li><a href="/kontakt/">Kontakt</a></li>
+</ul>
+</nav>
+<a class="mrg-btn" href="/#apps">Alle Apps</a>
+<details class="nav-toggle">
+<summary>Menü</summary>
+<nav class="nav-panel" aria-label="Hauptmenü (mobil)">
+<ul class="nav-list">
+<li><a href="/">Home</a></li>
+<li><a href="/#apps" aria-current="true">Apps</a></li>
+<li><a href="/unsere-services/">Unsere Services</a></li>
+<li><a href="/neues/">Updates</a></li>
+<li><a href="/kontakt/">Kontakt</a></li>
+</ul>
+</nav>
+</details>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<div class="app-shell">
+<aside class="app-side" aria-label="Apps">
+<p class="app-side-title">Apps</p>
+<nav aria-label="App wählen">
+<ul class="app-list">
+<li><a class="app-item" href="/doomscroll/"><span class="app-badge app-badge-img" aria-hidden="true"><img src="/assets/img/doomscroll-icon-128.png" width="128" height="128" loading="lazy" alt=""></span><span class="app-item-text"><span class="app-item-name">Doomscroll</span><span class="app-item-short">Erst bewegen, dann scrollen.</span></span></a></li>
+<li><a class="app-item" href="/mehr-oder-weniger/"><span class="app-badge app-badge-img" aria-hidden="true"><img src="/assets/img/mow-icon-128.png" width="128" height="128" loading="lazy" alt=""></span><span class="app-item-text"><span class="app-item-name">Mehr oder Weniger</span><span class="app-item-short">Kartenspiel für Android und iOS.</span></span></a></li>
+<li><a class="app-item" href="/talking/"><span class="app-badge app-badge-img" aria-hidden="true"><img src="/assets/img/talking-icon-128.png" width="128" height="128" loading="lazy" alt=""></span><span class="app-item-text"><span class="app-item-name">Talking</span><span class="app-item-short">Fragen für gute Gespräche.</span></span></a></li>
+<li><a class="app-item is-active" href="/statusman/" aria-current="true"><span class="app-badge app-badge-img" aria-hidden="true"><img src="/assets/img/statusman-icon-128.png" width="128" height="128" loading="lazy" alt=""></span><span class="app-item-text"><span class="app-item-name">Statusman</span><span class="app-item-short">Figur für die Statusleiste. In Arbeit.</span></span></a></li>
+</ul>
+</nav>
+<p class="app-side-title app-side-sub">Seiten: Statusman</p>
+<nav aria-label="Seiten von Statusman">
+<ul class="app-sublist">
+<li><a href="/statusman/" aria-current="page">Überblick</a></li>
+</ul>
+</nav>
+</aside>
+<div class="app-main" id="inhalt" tabindex="-1">
+<details class="app-switcher">
+<summary>App wählen: Statusman</summary>
+<div class="app-switcher-panel">
+<p class="app-side-title">Apps</p>
+<nav aria-label="App wählen">
+<ul class="app-list">
+<li><a class="app-item" href="/doomscroll/"><span class="app-badge app-badge-img" aria-hidden="true"><img src="/assets/img/doomscroll-icon-128.png" width="128" height="128" loading="lazy" alt=""></span><span class="app-item-text"><span class="app-item-name">Doomscroll</span><span class="app-item-short">Erst bewegen, dann scrollen.</span></span></a></li>
+<li><a class="app-item" href="/mehr-oder-weniger/"><span class="app-badge app-badge-img" aria-hidden="true"><img src="/assets/img/mow-icon-128.png" width="128" height="128" loading="lazy" alt=""></span><span class="app-item-text"><span class="app-item-name">Mehr oder Weniger</span><span class="app-item-short">Kartenspiel für Android und iOS.</span></span></a></li>
+<li><a class="app-item" href="/talking/"><span class="app-badge app-badge-img" aria-hidden="true"><img src="/assets/img/talking-icon-128.png" width="128" height="128" loading="lazy" alt=""></span><span class="app-item-text"><span class="app-item-name">Talking</span><span class="app-item-short">Fragen für gute Gespräche.</span></span></a></li>
+<li><a class="app-item is-active" href="/statusman/" aria-current="true"><span class="app-badge app-badge-img" aria-hidden="true"><img src="/assets/img/statusman-icon-128.png" width="128" height="128" loading="lazy" alt=""></span><span class="app-item-text"><span class="app-item-name">Statusman</span><span class="app-item-short">Figur für die Statusleiste. In Arbeit.</span></span></a></li>
+</ul>
+</nav>
+<p class="app-side-title app-side-sub">Seiten: Statusman</p>
+<nav aria-label="Seiten von Statusman">
+<ul class="app-sublist">
+<li><a href="/statusman/" aria-current="page">Überblick</a></li>
+</ul>
+</nav>
+</div>
+</details>
+<section class="mrg-sec mrg-hero mrg-bg-cream" aria-labelledby="h-hero">
+<div class="mrg-split">
+<div>
+<p class="sm-status"><b>In Arbeit</b> noch nicht veröffentlicht</p>
+<h1 id="h-hero">Statusman: ein Strichmännchen in deiner Statusleiste</h1>
+<p class="mrg-lead">Eine Android-App, mit der du dein Handy anpasst: Oben in der Statusleiste lebt eine kleine Figur, reagiert auf das, was passiert, und macht zwischendurch Sport.</p>
+<div class="mrg-btns"><a class="mrg-btn" href="/neues/">Updates ansehen</a><a class="mrg-btn mrg-btn-ghost" href="/kontakt/">Fragen? Schreib uns</a></div>
+<p class="mrg-small mrg-micro">Statusman ist noch nicht bei Google Play. Einen Termin und einen Preis nennen wir erst, wenn beides feststeht.</p>
+</div>
+<div class="mrg-pair mrg-visual" role="group" aria-label="Screenshot der App: Einstellungen mit Vorschau">
+<figure class="mrg-dev"><div class="mrg-phone"><div class="mrg-screen" style="aspect-ratio:720/1616"><img src="/assets/img/statusman-app.jpg" width="720" height="1616" alt="Statusman: App-Einstellungen mit Vorschau der Statusleiste, Knopf Zufällige Animation, Schalter Statusman aktiv, Farbauswahl und Größe"></div></div><figcaption>Einstellungen und Vorschau</figcaption></figure>
+</div>
+</div>
+</section>
+
+<section class="mrg-sec mrg-bg-white" aria-labelledby="h-leiste">
+<h2 id="h-leiste">So lebt er in der Leiste</h2>
+<div class="sm-strips">
+<figure><img src="/assets/img/statusman-leiste-wlan.jpg" width="1080" height="380" loading="lazy" alt="Zwei Statusleisten: Das schwarze Strichmännchen zielt neben den Empfangsbalken und freut sich über ein WLAN-Zeichen"><figcaption>Ein Ereignis: WLAN ist an.</figcaption></figure>
+<figure><img src="/assets/img/statusman-leiste-bluetooth.jpg" width="1080" height="135" loading="lazy" alt="Dunkle Statusleiste: Das weiße Strichmännchen tritt nach dem Bluetooth-Zeichen"><figcaption>Auf dunklem Grund ist die Figur weiß: Bluetooth ist aus.</figcaption></figure>
+<figure><img src="/assets/img/statusman-leiste-stuhl.jpg" width="1080" height="510" loading="lazy" alt="Drei Statusleisten im Dauermodus: Die Figur liest auf einem Stuhl, steht auf und kümmert sich um das WLAN-Zeichen"><figcaption>Im Dauermodus liest sie auf einem Stuhl, bis etwas passiert.</figcaption></figure>
+<figure><img src="/assets/img/statusman-leiste-quer.jpg" width="1200" height="222" loading="lazy" alt="Drei Querformat-Statusleisten: Die Figur spaziert auf einer Linie über die ganze Breite"><figcaption>Im Querformat spaziert sie über die ganze Breite.</figcaption></figure>
+</div>
+<p class="mrg-small">Aufnahmen aus dem Android-Emulator, Stand der Entwicklung im Dezember 2026. Das Aussehen kann sich bis zur Veröffentlichung noch ändern.</p>
+</section>
+
+<section class="mrg-sec mrg-bg-cream" aria-labelledby="h-kann">
+<h2 id="h-kann">Das steckt drin</h2>
+<div class="mrg-cards">
+<article class="mrg-card"><div class="mrg-ico mrg-ico-t" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Reagiert auf dein Handy</h3><p>Ladekabel, niedriger und voller Akku, Benachrichtigungen mit Ton oder Vibration, WLAN, Bluetooth, NFC, mobile Daten, Standort, Flugmodus, „Bitte nicht stören“ und Kopfhörer. Je Ereignis gibt es fünf Animationen.</p></article>
+<article class="mrg-card"><div class="mrg-ico mrg-ico-y" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="5" r="2"/><path d="M5 9l7 1 7-1M12 10v5M12 15l-4 6M12 15l4 6"/></svg></div><h3>Macht zwischendurch Sport</h3><p>Alle 30 bis 60 Minuten legt die Figur von sich aus los, zum Beispiel mit Fußball, Bogenschießen, Handstand, Klimmzügen oder Seilspringen: zwölf Aktionen mit je fünf Varianten.</p></article>
+<article class="mrg-card"><div class="mrg-ico mrg-ico-l" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M6 3v10h9M15 13l2 8M6 13l-1 8M9 9h4"/></svg></div><h3>Bleibt auch da, wenn du willst</h3><p>Im Dauermodus liest sie auf einem Stuhl, meditiert, angelt, döst, geht spazieren oder lässt die Beine baumeln. Passiert etwas, steht sie auf.</p></article>
+<article class="mrg-card"><div class="mrg-ico mrg-ico-p" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="4" width="18" height="6" rx="2"/><path d="M7 7h2M15 7h2M6 15h12M6 19h8"/></svg></div><h3>Deine Symbole bleiben frei</h3><p>Die Figur bewegt sich nur im freien Bereich zwischen Uhr und Symbolen. Bei gesperrtem Bildschirm macht sie Pause, auf Wunsch auch im Vollbild.</p></article>
+</div>
+</section>
+
+<section class="mrg-sec mrg-bg-white" aria-labelledby="h-einstellen">
+<h2 id="h-einstellen">Du stellst es ein</h2>
+<ul class="sm-list">
+<li>Jedes Ereignis und jede einzelne Animation an- oder ausschalten</li>
+<li>Größe und Zeitabstände wählen</li>
+<li>Farbe: automatisch passend zum Hintergrund (ab Android 11), Weiß, Schwarz, Blau oder Gelb</li>
+<li>Alles vorher in der Vorschau ansehen</li>
+</ul>
+</section>
+
+<section class="mrg-sec mrg-bg-cream" aria-labelledby="h-fragen">
+<h2 id="h-fragen">Gut zu wissen</h2>
+<details class="mrg-faq"><summary>Wann erscheint Statusman?</summary><div><p>Das steht noch nicht fest. Neuigkeiten stehen auf der <a href="/neues/">Updates-Seite</a>.</p></div></details>
+<details class="mrg-faq"><summary>Warum braucht Statusman die Bedienungshilfe?</summary><div><p>Android erlaubt nur über die Bedienungshilfe-Schnittstelle (AccessibilityService), über der Statusleiste zu zeichnen. Du schaltest sie selbst ein und kannst sie jederzeit wieder ausschalten. Die Datenschutzerklärung der App veröffentlichen wir, bevor die App erscheint.</p></div></details>
+<details class="mrg-faq"><summary>Gibt es Statusman für das iPhone?</summary><div><p>Nein. iOS lässt Apps nicht über die Statusleiste zeichnen, deshalb ist nur eine Android-App möglich.</p></div></details>
+</section>
+
+<section class="mrg-sec mrg-bg-white" aria-labelledby="h-fakten">
+<h2 id="h-fakten">Statusman auf einen Blick</h2>
+<table class="facts-table">
+<tbody>
+<tr><th scope="row">Anbieter</th><td>MRGstudios (Einzelunternehmen), Inhaber: Martin Bubert (siehe <a href="/impressum/">Impressum</a>)</td></tr>
+<tr><th scope="row">App</th><td>Statusman</td></tr>
+<tr><th scope="row">Plattform</th><td>Android, geplant ab Android 8.0</td></tr>
+<tr><th scope="row">Status</th><td>In Arbeit, noch nicht veröffentlicht</td></tr>
+<tr><th scope="row">Preis</th><td>Noch nicht festgelegt</td></tr>
+<tr><th scope="row">Sprache</th><td>Bisher nur Deutsch</td></tr>
+<tr><th scope="row">Kontakt</th><td><a href="mailto:Info.MRGstudios@web.de">Info.MRGstudios@web.de</a> oder <a href="/kontakt/">Kontakt</a></td></tr>
+</tbody>
+</table>
+</section>
+</div>
+</div>
+</main>
+<footer class="site-footer">
+<div class="footer-in">
+<div class="footer-grid">
+<div class="footer-brand">
+<img src="/assets/img/logo-icon-dunkel.png" width="160" height="199" loading="lazy" alt="MRGstudios Icon auf schwarzem Hintergrund: MRG-Monogramm im Farbverlauf mit leichtem Leuchten">
+<p>MRGstudios, Einzelunternehmen. Apps: Doomscroll, Mehr oder Weniger und Talking. In Arbeit: Statusman.</p>
+</div>
+<nav aria-label="Weitere Seiten" class="footer-nav">
+<div class="footer-col">
+<h2 class="footer-title">Apps</h2>
+<ul class="footer-links">
+<li><a href="/doomscroll/">Doomscroll</a></li>
+<li><a href="/mehr-oder-weniger/">Mehr oder Weniger</a></li>
+<li><a href="/talking/">Talking</a></li>
+<li><a href="/statusman/" aria-current="page">Statusman (in Arbeit)</a></li>
+</ul>
+<h2 class="footer-title">Unsere Services</h2>
+<ul class="footer-links">
+<li><a href="/unsere-services/">Apps für Betriebe und Vereine</a></li>
+<li><a href="/unsere-services/eigene-app/">Deine eigene App</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h2 class="footer-title">Rechtliches</h2>
+<ul class="footer-links">
+<li><a href="/impressum/">Impressum</a></li>
+<li><a href="/datenschutz/">Datenschutz</a></li>
+<li><a href="/app-datenschutz/doomscroll/">Datenschutz Doomscroll-App</a></li>
+<li><a href="/app-datenschutz/mehr-oder-weniger/">Datenschutz Mehr-oder-Weniger-App</a></li>
+<li><a href="/app-datenschutz/talking/">Datenschutz Talking-App</a></li>
+<li><a href="/app-datenschutz/">Alle App-Datenschutzerklärungen</a></li>
+<li><a href="/agbs-doomscroll/">AGB Doomscroll</a></li>
+<li><a href="/agbs-services/">AGB Unsere Services</a></li>
+<li><a href="/datenschutz-services/">Datenschutz Unsere Services</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h2 class="footer-title">Kontakt</h2>
+<ul class="footer-links">
+<li><a href="/kontakt/">Kontakt</a></li>
+<li><a href="mailto:Info.MRGstudios@web.de">Info.MRGstudios@web.de</a></li>
+</ul>
+</div>
+</nav>
+</div>
+<!--social-start-->
+<div class="footer-social">
+<h2 class="footer-title">Social Media</h2>
+<ul class="footer-links footer-links-row">
+<li><a href="https://www.youtube.com/@MRGstudios_Official" rel="noopener">YouTube MRGstudios</a></li>
+<li><a href="https://www.tiktok.com/@mrgstudios" rel="noopener">TikTok @mrgstudios</a></li>
+<li><a href="https://www.instagram.com/mrg_studios_/" rel="noopener">Instagram @mrg_studios_</a></li>
+<li><a href="https://www.instagram.com/mrgstudios_official/" rel="noopener">Instagram @mrgstudios_official</a></li>
+<li><a href="https://www.facebook.com/people/Jan-Bubert/61595889657884/" rel="noopener">Facebook Jan Bubert</a></li>
+</ul>
+</div>
+<!--social-end-->
+<div class="footer-legal">
+<p>Google Play, das Google-Play-Logo und Android sind Marken von Google LLC. Apple und App Store sind Marken bzw. Dienstleistungsmarken von Apple Inc., registriert in den USA und weiteren Ländern. iOS ist eine Marke bzw. eingetragene Marke von Cisco in den USA und weiteren Ländern und wird unter Lizenz verwendet.</p>
+<p class="footer-copy">© 2026 MRGstudios</p>
+</div>
+</div>
+</footer>
+</body>
+</html>

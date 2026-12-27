@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.mrgstudios.de/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://www.mrgstudios.de/doomscroll/</loc>
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://www.mrgstudios.de/neues/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://www.mrgstudios.de/kontakt/</loc>
@@ -67,5 +67,9 @@
   <url>
     <loc>https://www.mrgstudios.de/unsere-services/eigene-app/</loc>
     <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mrgstudios.de/statusman/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
 </urlset>
