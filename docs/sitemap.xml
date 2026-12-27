@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://www.mrgstudios.de/app-datenschutz/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://www.mrgstudios.de/app-datenschutz/doomscroll/</loc>
@@ -70,6 +70,10 @@
   </url>
   <url>
     <loc>https://www.mrgstudios.de/statusman/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mrgstudios.de/app-datenschutz/statusman/</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
 </urlset>
