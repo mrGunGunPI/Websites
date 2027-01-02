@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-mG1q143di97Ndfkpw2P+wcDeeQCBTuKtTFRLYEqOeYQ='; style-src 'sha256-Ug/uQGKnGIqdscxH8IhlD0YesXrkJxX8YVZWblxW/ik='; img-src 'self'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login</title>
+<meta name="description" content="Anmeldeseite von MRGstudios für einen Sicherheitstest.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="canonical" href="https://www.mrgstudios.de/hackme/">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon.png">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{display:flex;align-items:center;justify-content:center;padding:24px;background:#FEF8F5;color:#222561;font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+[hidden]{display:none!important}
+form{width:100%;max-width:20rem}
+input{display:block;width:100%;font:inherit;padding:14px 16px;margin:8px 0;border:2px solid #4A4D75;border-radius:10px;background:#fff;color:#222561}
+input:focus{outline:3px solid #6E2F94;outline-offset:1px}
+input[aria-invalid="true"]{border-color:#B00020}
+input:read-only{opacity:.55;cursor:progress}
+p{margin:0;font-size:1.4rem;font-weight:700;text-align:center}
+</style>
+</head>
+<body>
+<form id="f" method="post" autocomplete="off">
+<input id="u" type="text" placeholder="Benutzername" aria-label="Benutzername" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next">
+<input id="p" type="password" placeholder="Passwort" aria-label="Passwort" enterkeyhint="go">
+</form>
+<p id="ok" role="status" hidden></p>
+<script>
+(function(){
+"use strict";
+var SALT="7p4MqA0D+zImXBiLFjLR4g==",IV="rkkMHdrFkRHz3dSH",DATA="M9UNeOhwDLDiyfskh5J54iqrjzPsHgBFgd2wdhPeBIuFqWBH",ITER=600000,AAD="mrg-hackme-v1";
+var form=document.getElementById("f"),user=document.getElementById("u"),pass=document.getElementById("p"),ok=document.getElementById("ok");
+var laeuft=false;
+function bytes(s){return Uint8Array.from(atob(s),function(c){return c.charCodeAt(0);});}
+function sperren(an){laeuft=an;user.readOnly=an;pass.readOnly=an;}
+function fehler(){sperren(false);user.setAttribute("aria-invalid","true");pass.setAttribute("aria-invalid","true");pass.value="";pass.focus();}
+function anmelden(){
+  if(laeuft)return;
+  sperren(true);user.removeAttribute("aria-invalid");pass.removeAttribute("aria-invalid");
+  var enc=new TextEncoder();
+  crypto.subtle.importKey("raw",enc.encode(user.value.trim()+"\u0000"+pass.value),"PBKDF2",false,["deriveKey"])
+  .then(function(basis){return crypto.subtle.deriveKey({name:"PBKDF2",hash:"SHA-256",salt:bytes(SALT),iterations:ITER},basis,{name:"AES-GCM",length:256},false,["decrypt"]);})
+  .then(function(key){return crypto.subtle.decrypt({name:"AES-GCM",iv:bytes(IV),additionalData:enc.encode(AAD)},key,bytes(DATA));})
+  .then(function(klar){ok.textContent=new TextDecoder().decode(klar);form.hidden=true;ok.hidden=false;})
+  .catch(fehler);
+}
+form.addEventListener("submit",function(e){e.preventDefault();anmelden();});
+form.addEventListener("keydown",function(e){
+  if(e.key!=="Enter"||e.isComposing)return;
+  e.preventDefault();
+  if(e.target===user&&!pass.value){pass.focus();return;}
+  anmelden();
+});
+})();
+</script>
+</body>
+</html>
